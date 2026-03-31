@@ -1,0 +1,1579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cambridge Primary English – Stage 5 & 6 Complete Learning Material</title>
+<style>
+  /* ============ RESET & BASE ============ */
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Georgia', serif; font-size: 13pt; color: #1a1a2e; background: #f9f7f2; line-height: 1.7; }
+
+  /* ============ PRINT ============ */
+  @media print {
+    .no-print { display: none !important; }
+    body { background: white; font-size: 11pt; }
+    .page-break { page-break-before: always; }
+    .card, .box, .exercise-box, .answer-box { box-shadow: none !important; border: 1px solid #ccc !important; }
+    nav { display: none; }
+    h1, h2, h3 { page-break-after: avoid; }
+  }
+
+  /* ============ LAYOUT ============ */
+  .container { max-width: 960px; margin: 0 auto; padding: 20px; }
+
+  /* ============ COVER PAGE ============ */
+  .cover { background: linear-gradient(135deg, #1a237e 0%, #283593 40%, #1565c0 70%, #0288d1 100%);
+    color: white; text-align: center; padding: 80px 40px; min-height: 100vh;
+    display: flex; flex-direction: column; justify-content: center; align-items: center; }
+  .cover .badge { background: rgba(255,255,255,0.15); border: 2px solid rgba(255,255,255,0.4);
+    border-radius: 50px; padding: 8px 24px; font-size: 12pt; letter-spacing: 2px; margin-bottom: 30px; }
+  .cover h1 { font-size: 42pt; font-weight: bold; line-height: 1.2; margin-bottom: 16px; }
+  .cover h2 { font-size: 20pt; font-weight: normal; opacity: 0.9; margin-bottom: 40px; }
+  .cover .divider { width: 80px; height: 3px; background: #ffd54f; margin: 30px auto; }
+  .cover .info-row { display: flex; gap: 40px; justify-content: center; flex-wrap: wrap; margin-top: 30px; }
+  .cover .info-item { background: rgba(255,255,255,0.1); border-radius: 12px; padding: 16px 28px; text-align: center; }
+  .cover .info-item .num { font-size: 26pt; font-weight: bold; color: #ffd54f; }
+  .cover .info-item .lbl { font-size: 10pt; opacity: 0.8; margin-top: 4px; }
+
+  /* ============ NAVIGATION ============ */
+  nav { background: #1a237e; color: white; padding: 0; position: sticky; top: 0; z-index: 100;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3); }
+  nav .nav-inner { display: flex; align-items: center; gap: 0; overflow-x: auto; }
+  nav a { color: rgba(255,255,255,0.8); text-decoration: none; padding: 14px 18px; font-size: 10pt;
+    white-space: nowrap; border-bottom: 3px solid transparent; transition: all 0.2s; }
+  nav a:hover { color: white; background: rgba(255,255,255,0.1); border-bottom-color: #ffd54f; }
+  nav .nav-logo { padding: 14px 20px; font-weight: bold; font-size: 11pt; color: #ffd54f; border-right: 1px solid rgba(255,255,255,0.2); }
+
+  /* ============ TOC ============ */
+  .toc { background: white; border-radius: 12px; padding: 36px; margin: 30px 0; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+  .toc h2 { font-size: 20pt; color: #1a237e; margin-bottom: 24px; border-bottom: 2px solid #e8eaf6; padding-bottom: 10px; }
+  .toc-section { margin-bottom: 20px; }
+  .toc-section h3 { font-size: 13pt; color: #283593; margin-bottom: 8px; }
+  .toc-item { display: flex; justify-content: space-between; padding: 5px 0 5px 16px;
+    border-bottom: 1px dotted #ddd; font-size: 11pt; }
+  .toc-item a { color: #1565c0; text-decoration: none; }
+  .toc-item a:hover { text-decoration: underline; }
+
+  /* ============ SECTION HEADERS ============ */
+  .class-header { background: linear-gradient(135deg, #1a237e, #1565c0); color: white;
+    padding: 50px 40px; margin: 30px 0; border-radius: 12px; text-align: center; }
+  .class-header h1 { font-size: 32pt; margin-bottom: 8px; }
+  .class-header p { font-size: 14pt; opacity: 0.85; }
+
+  .unit-header { background: linear-gradient(135deg, #283593, #0288d1); color: white;
+    padding: 24px 32px; margin: 30px 0 16px; border-radius: 10px; }
+  .unit-header .unit-tag { font-size: 9pt; letter-spacing: 2px; opacity: 0.7; margin-bottom: 6px; }
+  .unit-header h2 { font-size: 20pt; margin: 0; }
+
+  .topic-header { background: #e8eaf6; border-left: 5px solid #3949ab; padding: 14px 20px;
+    margin: 24px 0 12px; border-radius: 0 8px 8px 0; }
+  .topic-header h3 { font-size: 15pt; color: #1a237e; margin: 0; }
+
+  /* ============ CONTENT CARDS ============ */
+  .card { background: white; border-radius: 10px; padding: 28px; margin: 16px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+  .card h4 { font-size: 13pt; color: #1a237e; margin-bottom: 12px; }
+
+  .concept-box { background: #e3f2fd; border: 1px solid #90caf9; border-radius: 8px; padding: 20px; margin: 16px 0; }
+  .concept-box h4 { color: #0d47a1; margin-bottom: 8px; }
+
+  .example-box { background: #f3e5f5; border-left: 4px solid #7b1fa2; padding: 16px 20px; margin: 14px 0; border-radius: 0 8px 8px 0; }
+  .example-box .label { font-size: 9pt; font-weight: bold; color: #6a1b9a; letter-spacing: 1px; margin-bottom: 6px; }
+
+  .rule-box { background: #fff8e1; border: 1px solid #ffcc02; border-radius: 8px; padding: 18px 20px; margin: 14px 0; }
+  .rule-box h4 { color: #e65100; margin-bottom: 8px; }
+
+  .exercise-box { background: #f1f8e9; border: 2px solid #aed581; border-radius: 8px; padding: 20px; margin: 20px 0; }
+  .exercise-box h4 { color: #33691e; margin-bottom: 12px; font-size: 12pt; }
+  .exercise-box .instructions { font-style: italic; color: #558b2f; margin-bottom: 14px; font-size: 11pt; }
+
+  .answer-box { background: #fce4ec; border: 2px solid #f48fb1; border-radius: 8px; padding: 18px; margin: 12px 0; }
+  .answer-box h4 { color: #880e4f; margin-bottom: 10px; }
+
+  .passage-box { background: #fafafa; border: 1px solid #e0e0e0; border-radius: 8px; padding: 22px; margin: 16px 0;
+    font-family: 'Georgia', serif; font-size: 12pt; line-height: 1.9; }
+  .passage-box .passage-title { font-size: 14pt; font-weight: bold; color: #1a237e; margin-bottom: 12px; text-align: center; }
+  .passage-box .passage-source { text-align: right; font-style: italic; font-size: 10pt; color: #757575; margin-top: 12px; }
+
+  .writing-frame { background: #fff9c4; border: 1px dashed #f9a825; border-radius: 8px; padding: 20px; margin: 16px 0; }
+  .writing-frame h4 { color: #e65100; margin-bottom: 10px; }
+
+  .tip-box { background: #e8f5e9; border-left: 4px solid #43a047; padding: 14px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+  .tip-box .tip-label { font-size: 9pt; font-weight: bold; color: #1b5e20; letter-spacing: 1px; }
+
+  /* ============ TABLES ============ */
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 11.5pt; }
+  th { background: #1a237e; color: white; padding: 10px 14px; text-align: left; }
+  td { padding: 9px 14px; border-bottom: 1px solid #e0e0e0; }
+  tr:nth-child(even) td { background: #f5f5f5; }
+  tr:hover td { background: #e8eaf6; }
+
+  /* ============ LISTS ============ */
+  .content-list { padding-left: 24px; margin: 10px 0; }
+  .content-list li { margin-bottom: 6px; font-size: 12pt; }
+  ol.exercises { counter-reset: ex; padding-left: 0; list-style: none; }
+  ol.exercises li { counter-increment: ex; padding: 8px 0 8px 36px; position: relative; border-bottom: 1px solid #eee; font-size: 12pt; }
+  ol.exercises li::before { content: counter(ex) "."; position: absolute; left: 8px; color: #3949ab; font-weight: bold; }
+  .blank { display: inline-block; min-width: 120px; border-bottom: 2px solid #333; margin: 0 4px; }
+
+  /* ============ SCHEDULE TABLE ============ */
+  .schedule-day { background: #e8eaf6; }
+  .schedule-topic { font-weight: bold; color: #1a237e; }
+  .schedule-activity { font-size: 11pt; color: #424242; }
+
+  /* ============ BADGES ============ */
+  .badge-easy { background: #c8e6c9; color: #1b5e20; padding: 2px 10px; border-radius: 20px; font-size: 9pt; font-weight: bold; }
+  .badge-med { background: #fff9c4; color: #e65100; padding: 2px 10px; border-radius: 20px; font-size: 9pt; font-weight: bold; }
+  .badge-hard { background: #ffccbc; color: #bf360c; padding: 2px 10px; border-radius: 20px; font-size: 9pt; font-weight: bold; }
+
+  /* ============ MISC ============ */
+  p { margin-bottom: 10px; }
+  .indent { text-indent: 2em; }
+  .center { text-align: center; }
+  .bold { font-weight: bold; }
+  strong { color: #1a237e; }
+  .divider-line { border: none; border-top: 2px solid #e8eaf6; margin: 30px 0; }
+  .speech-box { background: #f3f4f6; border-left: 4px solid #6366f1; padding: 14px 20px; margin: 10px 0; border-radius: 0 8px 8px 0; font-style: italic; }
+
+  /* Score boxes for tests */
+  .test-score { display: flex; gap: 20px; margin: 16px 0; flex-wrap: wrap; }
+  .score-item { background: #e8eaf6; border-radius: 8px; padding: 12px 20px; text-align: center; min-width: 100px; }
+  .score-item .score-num { font-size: 20pt; font-weight: bold; color: #1a237e; }
+  .score-item .score-lbl { font-size: 9pt; color: #666; }
+
+  .columns-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 600px) { .columns-2 { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<!-- COVER PAGE -->
+<div class="cover no-print" id="top">
+  <div class="badge">CAMBRIDGE PRIMARY ENGLISH</div>
+  <h1>Stage 5 & 6<br>Complete Learning Material</h1>
+  <h2>Aligned with Cambridge Primary Curriculum<br>& Lower Secondary Checkpoint</h2>
+  <div class="divider"></div>
+  <div class="info-row">
+    <div class="info-item"><div class="num">2</div><div class="lbl">Class Levels</div></div>
+    <div class="info-item"><div class="num">18</div><div class="lbl">Topic Units</div></div>
+    <div class="info-item"><div class="num">60+</div><div class="lbl">Exercises</div></div>
+    <div class="info-item"><div class="num">4</div><div class="lbl">Skill Areas</div></div>
+  </div>
+  <p style="margin-top:40px; opacity:0.7; font-size:11pt;">Reading · Writing · Grammar · Vocabulary · Speaking & Listening</p>
+</div>
+
+<!-- NAV -->
+<nav class="no-print">
+  <div class="nav-inner">
+    <div class="nav-logo">📚 Cam Eng 5–6</div>
+    <a href="#class5">Class 5</a>
+    <a href="#c5-reading">Reading 5</a>
+    <a href="#c5-writing">Writing 5</a>
+    <a href="#c5-grammar">Grammar 5</a>
+    <a href="#c5-vocab">Vocab 5</a>
+    <a href="#class6">Class 6</a>
+    <a href="#c6-reading">Reading 6</a>
+    <a href="#c6-writing">Writing 6</a>
+    <a href="#c6-grammar">Grammar 6</a>
+    <a href="#c6-vocab">Vocab 6</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#tests">Tests</a>
+  </div>
+</nav>
+
+<div class="container">
+
+<!-- ===================== TABLE OF CONTENTS ===================== -->
+<div class="toc">
+  <h2>📋 Table of Contents</h2>
+  <div class="columns-2">
+    <div>
+      <div class="toc-section">
+        <h3>📘 Class 5 English</h3>
+        <div class="toc-item"><a href="#c5-reading">A. Reading</a></div>
+        <div class="toc-item"><a href="#c5-fiction">Fiction Passages & Comprehension</a></div>
+        <div class="toc-item"><a href="#c5-nonfiction">Non-Fiction Passages</a></div>
+        <div class="toc-item"><a href="#c5-writing">B. Writing</a></div>
+        <div class="toc-item"><a href="#c5-para">Paragraph Writing</a></div>
+        <div class="toc-item"><a href="#c5-story">Story Writing</a></div>
+        <div class="toc-item"><a href="#c5-letter">Letter Writing</a></div>
+        <div class="toc-item"><a href="#c5-desc">Descriptive Writing</a></div>
+        <div class="toc-item"><a href="#c5-grammar">C. Grammar & Language</a></div>
+        <div class="toc-item"><a href="#c5-pos">Parts of Speech</a></div>
+        <div class="toc-item"><a href="#c5-tense">Tenses</a></div>
+        <div class="toc-item"><a href="#c5-sentence">Sentence Structure</a></div>
+        <div class="toc-item"><a href="#c5-punct">Punctuation</a></div>
+        <div class="toc-item"><a href="#c5-articles">Articles & Prepositions</a></div>
+        <div class="toc-item"><a href="#c5-vocab">D. Vocabulary Development</a></div>
+      </div>
+    </div>
+    <div>
+      <div class="toc-section">
+        <h3>📗 Class 6 English</h3>
+        <div class="toc-item"><a href="#c6-reading">A. Reading</a></div>
+        <div class="toc-item"><a href="#c6-fiction">Fiction Passages & Comprehension</a></div>
+        <div class="toc-item"><a href="#c6-nonfiction">Non-Fiction Passages</a></div>
+        <div class="toc-item"><a href="#c6-writing">B. Writing</a></div>
+        <div class="toc-item"><a href="#c6-story">Story & Narrative Writing</a></div>
+        <div class="toc-item"><a href="#c6-formal">Formal Letter & Report</a></div>
+        <div class="toc-item"><a href="#c6-persuasive">Persuasive Writing</a></div>
+        <div class="toc-item"><a href="#c6-grammar">C. Grammar & Language</a></div>
+        <div class="toc-item"><a href="#c6-complex">Complex Sentences</a></div>
+        <div class="toc-item"><a href="#c6-voice">Active & Passive Voice</a></div>
+        <div class="toc-item"><a href="#c6-speech">Direct & Indirect Speech</a></div>
+        <div class="toc-item"><a href="#c6-conditionals">Conditionals</a></div>
+        <div class="toc-item"><a href="#c6-vocab">D. Vocabulary Development</a></div>
+        <div class="toc-item"><a href="#schedule">📅 Study Schedule (30 & 60 Day)</a></div>
+        <div class="toc-item"><a href="#tests">📝 Assessment Tests</a></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================================================================ -->
+<!--                     CLASS 5 SECTION                              -->
+<!-- ================================================================ -->
+
+<div class="class-header" id="class5">
+  <h1>📘 Class 5 English</h1>
+  <p>Cambridge Primary Stage 5 — Building Foundations in Reading, Writing, Grammar & Vocabulary</p>
+</div>
+
+<!-- ====== CLASS 5: READING ====== -->
+<div id="c5-reading">
+  <div class="unit-header">
+    <div class="unit-tag">CLASS 5 · SECTION A</div>
+    <h2>📖 Reading — Fiction & Non-Fiction</h2>
+  </div>
+
+  <div class="card">
+    <h4>What is Reading Comprehension?</h4>
+    <p>Reading comprehension means understanding what you read — not just the words, but also the <strong>ideas, feelings, and messages</strong> the writer wants to share. Cambridge tests three types of questions:</p>
+    <div class="columns-2">
+      <div class="concept-box">
+        <h4>1. Literal Questions</h4>
+        <p>The answer is <strong>directly stated</strong> in the text. Look for it word-for-word or in a simple form.</p>
+        <p><em>Example: "Where did Poorna train for climbing?"</em></p>
+      </div>
+      <div class="concept-box">
+        <h4>2. Inferential Questions</h4>
+        <p>The answer is <strong>not directly stated</strong> — you must read between the lines and use clues.</p>
+        <p><em>Example: "How do you think Poorna felt before her climb?"</em></p>
+      </div>
+    </div>
+    <div class="concept-box" style="margin-top:12px;">
+      <h4>3. Evaluative Questions</h4>
+      <p>You give your <strong>own opinion</strong> based on the text, using evidence. These often ask "Do you think…?" or "How effective is…?"</p>
+    </div>
+  </div>
+
+  <div id="c5-fiction">
+    <div class="topic-header"><h3>Fiction Passage 1 — Adventure Story</h3></div>
+
+    <div class="passage-box">
+      <div class="passage-title">The Mountain of Storms</div>
+      <p class="indent">Thirteen-year-old Maya gripped the icy rope and looked up. The summit was still three hours away, but the sky had turned an angry grey. Her guide, Pemba, crouched beside her and pointed at the distant clouds.</p>
+      <p class="indent">"Storm is coming," he said quietly. "We can turn back now, or we push for the top. Your choice."</p>
+      <p class="indent">Maya's fingers were numb inside her thick gloves. She thought of her mother waiting at base camp, probably staring up at the mountain right now with worried eyes. She thought of the two years of training — the early mornings, the burning muscles, the hundreds of times she had wanted to give up but hadn't.</p>
+      <p class="indent">She tightened the rope and looked into Pemba's weathered face. "We push," she said.</p>
+      <p class="indent">As they climbed higher, the wind began to howl like a wounded animal. Snow whipped against Maya's goggles. Each step felt like lifting a boulder. But somewhere deep inside, a small, steady flame refused to go out.</p>
+      <p class="indent">Then — through the roaring wind — she felt something firm beneath her boot. Flat ground. She had reached the top.</p>
+      <div class="passage-source">— Original passage for practice purposes</div>
+    </div>
+
+    <div class="tip-box">
+      <div class="tip-label">📌 READING TIP</div>
+      <p>Before answering questions: (1) Read the passage twice. (2) Underline key words. (3) Re-read the relevant paragraph before writing your answer.</p>
+    </div>
+
+    <div class="exercise-box">
+      <h4>📝 Comprehension Questions — Passage 1</h4>
+      <div class="instructions">Answer in complete sentences where possible. Look back at the passage for evidence.</div>
+      <ol class="exercises">
+        <li><span class="badge-easy">Literal</span> How old is Maya? Where is she in this story?</li>
+        <li><span class="badge-easy">Literal</span> What did Pemba point at? What did he say to Maya?</li>
+        <li><span class="badge-med">Inferential</span> Why did Maya decide to push on despite the storm? Give <em>two</em> reasons from the text.</li>
+        <li><span class="badge-med">Inferential</span> What does "a small, steady flame refused to go out" mean? What quality of Maya's character does this describe?</li>
+        <li><span class="badge-hard">Evaluative</span> The writer uses the simile "the wind began to howl like a wounded animal." What effect does this create? Do you think it is effective? Explain your view.</li>
+        <li><span class="badge-hard">Vocabulary</span> Find a word in the passage that means <em>old and worn from hard use or weather.</em> Use it in your own sentence.</li>
+      </ol>
+    </div>
+
+    <div class="answer-box">
+      <h4>✅ Sample Answers — Passage 1</h4>
+      <ol class="exercises">
+        <li>Maya is thirteen years old. She is on a mountain, trying to reach the summit.</li>
+        <li>Pemba pointed at distant storm clouds. He told Maya that a storm was coming and gave her the choice to turn back or continue.</li>
+        <li>Maya decided to push on because she thought of her two years of training and all the hard work she had put in. She also thought of the many times she had wanted to give up but had not.</li>
+        <li>The phrase means that Maya's determination or inner strength was still alive. It describes her <strong>perseverance and courage</strong> — she was not ready to give up even in the most difficult conditions.</li>
+        <li>The simile compares the wind to a wounded, howling animal, which creates a <strong>powerful, dramatic effect</strong>. It suggests the wind is fierce, unpredictable and frightening. I think it is effective because it helps us picture and almost hear the terrifying conditions Maya faced.</li>
+        <li>The word is <strong>"weathered"</strong>. Example: <em>The fisherman's weathered hands showed years of hard work at sea.</em></li>
+      </ol>
+    </div>
+  </div>
+
+  <div id="c5-nonfiction">
+    <div class="topic-header"><h3>Non-Fiction Passage — Biography</h3></div>
+
+    <div class="passage-box">
+      <div class="passage-title">Poorna Malavath: The Youngest Girl to Conquer Everest</div>
+      <p class="indent">On 25 May 2014, Poorna Malavath, a thirteen-year-old girl from Telangana, India, became the youngest female ever to reach the summit of Mount Everest. What makes her achievement even more remarkable is that she came from a tribal farming community where girls rarely had the opportunity to pursue such ambitions.</p>
+      <p class="indent">Poorna had shown athletic talent from a young age. When Praveen Kumar Nanda, an officer with the Social Welfare Department, noticed her potential, he arranged for her to join a mountaineering programme. Poorna had barely seen mountains before, yet she trained tirelessly for two years.</p>
+      <p class="indent">The expedition was gruelling. Poorna faced extreme cold, altitude sickness, and dangerous icefalls. Yet she pressed on with quiet determination. At 11:00 am on that May morning, she planted the Indian national flag on top of the world.</p>
+      <p class="indent">Her story has inspired millions of girls across India and beyond. "If I can do it," she has said, "so can any child." Poorna went on to complete other major expeditions, proving that her Everest climb was not a one-time miracle but the beginning of a life lived at altitude.</p>
+      <div class="passage-source">— Adapted for educational purposes</div>
+    </div>
+
+    <div class="exercise-box">
+      <h4>📝 Comprehension Questions — Non-Fiction Passage</h4>
+      <div class="instructions">Use evidence from the text in your answers.</div>
+      <ol class="exercises">
+        <li><span class="badge-easy">Literal</span> When did Poorna reach the summit of Everest? How old was she?</li>
+        <li><span class="badge-easy">Literal</span> Who helped Poorna join a mountaineering programme?</li>
+        <li><span class="badge-med">Inferential</span> Why does the writer say Poorna's achievement is "even more remarkable"? Explain using the text.</li>
+        <li><span class="badge-med">Vocabulary</span> What does the word <em>gruelling</em> suggest about the expedition? Choose a synonym for this word.</li>
+        <li><span class="badge-hard">Evaluative</span> What is the purpose of this biography? How does the final paragraph support that purpose?</li>
+        <li><span class="badge-hard">Language</span> Find an example of <strong>alliteration</strong> in paragraph 3. What effect does it create?</li>
+      </ol>
+    </div>
+
+    <div class="answer-box">
+      <h4>✅ Sample Answers — Non-Fiction Passage</h4>
+      <ol class="exercises">
+        <li>Poorna reached the summit on 25 May 2014. She was thirteen years old.</li>
+        <li>Praveen Kumar Nanda, an officer with the Social Welfare Department, helped Poorna.</li>
+        <li>Her achievement is more remarkable because she came from a tribal farming community where girls rarely had the chance to pursue such ambitions. She started from very difficult circumstances, with no experience of mountains.</li>
+        <li><em>Gruelling</em> suggests the expedition was extremely difficult and exhausting. A synonym could be: <strong>punishing, exhausting, or arduous</strong>.</li>
+        <li>The purpose is to <strong>inspire</strong> readers, particularly young girls, by showing that extraordinary things are possible despite difficult backgrounds. The final paragraph supports this by emphasising that Poorna continued to achieve, proving it was the "beginning of a life lived at altitude" rather than a single achievement.</li>
+        <li>An example of alliteration in paragraph 3 is <strong>"pressed on"</strong> or more clearly "dangerous icefalls." The use of alliteration in "quiet determination" creates a calm, focused tone that highlights Poorna's inner strength.</li>
+      </ol>
+    </div>
+  </div>
+</div>
+
+<!-- ====== CLASS 5: WRITING ====== -->
+<div id="c5-writing">
+  <div class="unit-header">
+    <div class="unit-tag">CLASS 5 · SECTION B</div>
+    <h2>✍️ Writing Skills</h2>
+  </div>
+
+  <div id="c5-para">
+    <div class="topic-header"><h3>Paragraph Writing</h3></div>
+    <div class="card">
+      <h4>What is a Good Paragraph?</h4>
+      <p>A paragraph is a group of sentences about <strong>one main idea</strong>. A well-structured paragraph has:</p>
+      <div class="rule-box">
+        <h4>🔑 The PEEL Structure</h4>
+        <table>
+          <tr><th>Letter</th><th>Stands For</th><th>Explanation</th></tr>
+          <tr><td><strong>P</strong></td><td>Point</td><td>State your main idea in the first sentence (topic sentence)</td></tr>
+          <tr><td><strong>E</strong></td><td>Evidence / Example</td><td>Support your point with a fact, quote or example</td></tr>
+          <tr><td><strong>E</strong></td><td>Explain</td><td>Explain how the evidence supports your point</td></tr>
+          <tr><td><strong>L</strong></td><td>Link</td><td>Connect back to the question or link to the next paragraph</td></tr>
+        </table>
+      </div>
+      <div class="example-box">
+        <div class="label">✅ EXAMPLE PARAGRAPH (PEEL)</div>
+        <p><strong>Point:</strong> Exercise is essential for a child's health and well-being. <strong>(Evidence)</strong> Studies show that children who exercise for at least 60 minutes a day are less likely to suffer from obesity or heart disease. <strong>(Explain)</strong> This is because physical activity strengthens the heart and muscles while burning excess calories. <strong>(Link)</strong> Therefore, schools should make regular physical education a priority in their timetable.</p>
+      </div>
+    </div>
+
+    <div class="exercise-box">
+      <h4>📝 Paragraph Writing Exercises</h4>
+      <div class="instructions">Write a paragraph of 5–7 sentences using the PEEL structure on each topic below.</div>
+      <ol class="exercises">
+        <li><span class="badge-easy">Easy</span> Write a paragraph about <strong>your favourite season</strong>. Start with: "My favourite season is _______ because..."</li>
+        <li><span class="badge-med">Medium</span> Write a paragraph explaining <strong>why reading books is important</strong> for young people.</li>
+        <li><span class="badge-hard">Advanced</span> Write a paragraph giving your opinion on: <strong>"Schools should replace homework with more outdoor activities."</strong> Include your point, evidence and a clear explanation.</li>
+      </ol>
+    </div>
+
+    <div class="writing-frame">
+      <h4>📋 Writing Frame for Exercise 2</h4>
+      <p>Reading books is important for young people because ___________.</p>
+      <p>For example, when we read, we ___________.</p>
+      <p>This helps us to ___________ and also ___________.</p>
+      <p>Furthermore, books can ___________.</p>
+      <p>Therefore, it is clear that reading ___________ for young people.</p>
+    </div>
+  </div>
+
+  <div id="c5-story">
+    <div class="topic-header"><h3>Story Writing</h3></div>
+    <div class="card">
+      <h4>Story Structure — The Five-Part Plan</h4>
+      <div class="rule-box">
+        <h4>🏗️ Story Architecture</h4>
+        <table>
+          <tr><th>Part</th><th>Name</th><th>What to Include</th></tr>
+          <tr><td>1</td><td><strong>Opening / Setting</strong></td><td>Introduce characters, time, place. Hook the reader with an interesting first line.</td></tr>
+          <tr><td>2</td><td><strong>Build-up</strong></td><td>Develop characters and situation. Create interest and tension.</td></tr>
+          <tr><td>3</td><td><strong>Problem / Conflict</strong></td><td>Something goes wrong or a challenge appears. This is the most exciting part.</td></tr>
+          <tr><td>4</td><td><strong>Resolution</strong></td><td>The problem is solved — or not! Show how characters respond.</td></tr>
+          <tr><td>5</td><td><strong>Ending / Reflection</strong></td><td>Wrap up the story. May include a lesson, reflection, or twist.</td></tr>
+        </table>
+      </div>
+      <div class="tip-box">
+        <div class="tip-label">✍️ WRITING TIPS FOR GREAT STORIES</div>
+        <ul class="content-list">
+          <li>Begin with a <strong>powerful opening</strong> — action, dialogue, or a question.</li>
+          <li>Use <strong>all five senses</strong> to describe settings: sight, sound, smell, touch, taste.</li>
+          <li>Show feelings through <strong>actions</strong>, not just telling: "Her hands shook" not "She was scared."</li>
+          <li>Use <strong>varied sentence lengths</strong> — short sentences create tension; longer ones build atmosphere.</li>
+          <li>Include <strong>dialogue</strong> to make characters come alive.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="example-box">
+      <div class="label">✅ SAMPLE STORY OPENING</div>
+      <p>The door to the old library had been locked for twenty years. Nobody knew why. Nobody dared ask. So when Zara found the key tucked inside her grandmother's diary, she did the only thing any sensible twelve-year-old would do.</p>
+      <p>She opened it.</p>
+    </div>
+
+    <div class="exercise-box">
+      <h4>📝 Story Writing Tasks</h4>
+      <ol class="exercises">
+        <li><span class="badge-easy">Guided</span> Use the five-part plan to write a short story (3–4 paragraphs) about <strong>a child who finds something unexpected.</strong> Use the opening above if you wish.</li>
+        <li><span class="badge-med">Semi-guided</span> Write a story beginning with: <strong>"The moment the lights went out, everything changed."</strong> Plan your story first using the five-part structure.</li>
+        <li><span class="badge-hard">Independent</span> Write a complete story (5 paragraphs) with a <strong>twist ending</strong>. Your story must include: a moment of danger, at least two characters, and at least one piece of dialogue.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div id="c5-letter">
+    <div class="topic-header"><h3>Letter Writing — Formal & Informal</h3></div>
+    <div class="card">
+      <div class="columns-2">
+        <div>
+          <h4>📬 Informal Letter Structure</h4>
+          <div class="concept-box">
+            <p><strong>Your Address</strong> (top right)<br>
+            <strong>Date</strong><br><br>
+            <strong>Dear [First name],</strong><br><br>
+            <em>Opening paragraph</em> — say why you are writing<br><br>
+            <em>Main paragraphs</em> — news, questions, details<br><br>
+            <em>Closing paragraph</em> — looking forward to hearing back<br><br>
+            <strong>Lots of love, / Best wishes,</strong><br>
+            [Your name]</p>
+          </div>
+          <div class="tip-box"><div class="tip-label">KEY FEATURES</div>
+            <p>Chatty tone · Contractions (I'm, you're) · Personal questions · Exclamation marks · Friendly sign-off</p>
+          </div>
+        </div>
+        <div>
+          <h4>📄 Formal Letter Structure</h4>
+          <div class="concept-box">
+            <p><strong>Your Address</strong> (top right)<br>
+            <strong>Recipient's Address</strong> (left)<br>
+            <strong>Date</strong><br><br>
+            <strong>Dear Mr/Ms [Surname],</strong><br><br>
+            <em>Opening paragraph</em> — state your purpose clearly<br><br>
+            <em>Main paragraphs</em> — explain your points formally<br><br>
+            <em>Closing paragraph</em> — polite request / next steps<br><br>
+            <strong>Yours sincerely,</strong><br>
+            [Full name]</p>
+          </div>
+          <div class="tip-box"><div class="tip-label">KEY FEATURES</div>
+            <p>Formal tone · No contractions · Full sentences · Polite language · Professional sign-off</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="example-box">
+      <div class="label">✅ SAMPLE INFORMAL LETTER</div>
+      <p style="text-align:right;">14 Rose Lane, Mumbai 400 001<br>12th October 2024</p>
+      <p>Dear Priya,</p>
+      <p>I hope you're doing well! It feels like ages since I last saw you at camp. I'm writing because something amazing happened last week — our school science team won the regional competition!</p>
+      <p>It was such a nerve-wracking day. There were twelve teams from different schools, and I genuinely didn't think we had a chance. But when they called our name, I couldn't believe it. We're going to the national finals in December!</p>
+      <p>I wish you could come and cheer us on. Maybe you can ask your parents? It would be so much fun to meet up again. Write back soon and tell me all your news!</p>
+      <p>Lots of love,<br>Ananya</p>
+    </div>
+
+    <div class="exercise-box">
+      <h4>📝 Letter Writing Tasks</h4>
+      <ol class="exercises">
+        <li><span class="badge-easy">Informal</span> Write a letter to a friend telling them about a <strong>school trip you went on</strong>. Include: where you went, what happened, your feelings.</li>
+        <li><span class="badge-med">Formal</span> Write a formal letter to your school principal <strong>requesting a library update</strong> — more books, comfortable seating, and longer library hours. Give clear reasons for each request.</li>
+        <li><span class="badge-hard">Both</span> Compare your two letters. Write <strong>5 differences</strong> you notice in tone, vocabulary, and structure.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div id="c5-desc">
+    <div class="topic-header"><h3>Descriptive Writing</h3></div>
+    <div class="card">
+      <h4>Painting Pictures with Words</h4>
+      <p>Descriptive writing uses <strong>figurative language, sensory details, and strong vocabulary</strong> to create a vivid picture in the reader's mind.</p>
+      <div class="rule-box">
+        <h4>🎨 Key Techniques</h4>
+        <table>
+          <tr><th>Technique</th><th>Definition</th><th>Example</th></tr>
+          <tr><td><strong>Simile</strong></td><td>Comparing using "like" or "as"</td><td>The moon was <em>as bright as a lantern.</em></td></tr>
+          <tr><td><strong>Metaphor</strong></td><td>Saying something IS something else</td><td>The road was <em>a silver ribbon</em> in the moonlight.</td></tr>
+          <tr><td><strong>Personification</strong></td><td>Giving human qualities to non-human things</td><td>The <em>wind whispered</em> through the trees.</td></tr>
+          <tr><td><strong>Alliteration</strong></td><td>Repeating the same sound at word starts</td><td><em>Softly, silently, snow</em> began to fall.</td></tr>
+          <tr><td><strong>Onomatopoeia</strong></td><td>Words that sound like what they describe</td><td>The river <em>gurgled</em> and <em>splashed</em>.</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="exercise-box">
+      <h4>📝 Descriptive Writing Tasks</h4>
+      <ol class="exercises">
+        <li><span class="badge-easy">Sentences</span> Rewrite these dull sentences using at least one technique each:
+          <ul class="content-list" style="margin-top:8px;">
+            <li>a) The sea was big. → _______</li>
+            <li>b) The old house was scary. → _______</li>
+            <li>c) It was a hot day. → _______</li>
+          </ul>
+        </li>
+        <li><span class="badge-med">Paragraph</span> Describe a <strong>market or bazaar</strong> you have visited (or imagined). Use at least three different techniques. Include: sounds, smells, colours, and the feeling of the crowd.</li>
+        <li><span class="badge-hard">Full piece</span> Write a descriptive piece (3–4 paragraphs) titled: <strong>"A Storm at Sea."</strong> Build the atmosphere from calm → stormy → aftermath. Use personification, simile and metaphor.</li>
+      </ol>
+    </div>
+
+    <div class="answer-box">
+      <h4>✅ Sample Answers — Exercise 1</h4>
+      <p>a) The sea stretched endlessly before us, a vast, restless giant breathing in and out with each wave.</p>
+      <p>b) The old house crouched in the shadows like a hunched giant, watching visitors with its broken, hollow eyes.</p>
+      <p>c) The sun blazed mercilessly, turning the streets into a furnace where even the shadows offered no escape.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ====== CLASS 5: GRAMMAR ====== -->
+<div id="c5-grammar">
+  <div class="unit-header">
+    <div class="unit-tag">CLASS 5 · SECTION C</div>
+    <h2>🔤 Grammar & Language Skills</h2>
+  </div>
+
+  <div id="c5-pos">
+    <div class="topic-header"><h3>Parts of Speech</h3></div>
+    <div class="card">
+      <table>
+        <tr><th>Part of Speech</th><th>What it does</th><th>Examples</th></tr>
+        <tr><td><strong>Noun</strong></td><td>Names a person, place, thing or idea</td><td>girl, river, freedom, Mumbai</td></tr>
+        <tr><td><strong>Pronoun</strong></td><td>Replaces a noun</td><td>she, it, they, we, him</td></tr>
+        <tr><td><strong>Verb</strong></td><td>Shows action or state of being</td><td>run, think, is, has, seemed</td></tr>
+        <tr><td><strong>Adjective</strong></td><td>Describes a noun</td><td>tall, ancient, mysterious, cold</td></tr>
+        <tr><td><strong>Adverb</strong></td><td>Describes a verb, adjective or other adverb</td><td>quickly, very, softly, always</td></tr>
+        <tr><td><strong>Conjunction</strong></td><td>Joins words or clauses</td><td>and, but, because, although, so</td></tr>
+        <tr><td><strong>Preposition</strong></td><td>Shows relationship (time, place, direction)</td><td>in, on, under, before, beside</td></tr>
+        <tr><td><strong>Article</strong></td><td>Introduces a noun</td><td>a, an, the</td></tr>
+        <tr><td><strong>Interjection</strong></td><td>Expresses strong feeling</td><td>Oh! Wow! Ouch!</td></tr>
+      </table>
+    </div>
+
+    <div class="exercise-box">
+      <h4>📝 Parts of Speech Exercises</h4>
+      <ol class="exercises">
+        <li><span class="badge-easy">Identify</span> Underline the <strong>nouns</strong> and circle the <strong>verbs</strong> in these sentences:
+          <ul class="content-list" style="margin-top:8px;">
+            <li>a) The brave explorer climbed the steep mountain.</li>
+            <li>b) Our teacher explained the difficult question carefully.</li>
+            <li>c) Three small children played happily in the garden.</li>
+          </ul>
+        </li>
+        <li><span class="badge-med">Fill in</span> Complete with the correct part of speech shown in brackets:
+          <ul class="content-list" style="margin-top:8px;">
+            <li>a) The _______ [adj] cat slept on the _______ [adj] mat.</li>
+            <li>b) She ran _______ [adv] towards the exit.</li>
+            <li>c) _______ [conj] it was raining, we continued the match.</li>
+          </ul>
+        </li>
+        <li><span class="badge-hard">Sort</span> Sort these words into the correct column: <em>beautiful, however, London, although, they, sprint, gently, under, the</em>
+          <table style="margin-top:10px;">
+            <tr><th>Noun</th><th>Verb</th><th>Adjective</th><th>Adverb</th><th>Conjunction</th><th>Other</th></tr>
+            <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+          </table>
+        </li>
+      </ol>
+    </div>
+
+    <div class="answer-box">
+      <h4>✅ Answers — Parts of Speech</h4>
+      <p><strong>Ex 1:</strong> a) Nouns: explorer, mountain | Verbs: climbed; b) Nouns: teacher, question | Verbs: explained; c) Nouns: children, garden | Verbs: played</p>
+      <p><strong>Ex 2:</strong> a) lazy/fluffy; soft/warm b) quickly/frantically c) Although/Even though</p>
+      <p><strong>Ex 3:</strong> Noun: London | Verb: sprint | Adjective: beautiful | Adverb: gently | Conjunction: however, although | Other: they (pronoun), under (preposition), the (article)</p>
+    </div>
+  </div>
+
+  <div id="c5-tense">
+    <div class="topic-header"><h3>Tenses — Present, Past & Future</h3></div>
+    <div class="card">
+      <table>
+        <tr><th>Tense</th><th>When used</th><th>Structure</th><th>Example</th></tr>
+        <tr><td><strong>Simple Present</strong></td><td>Regular actions, facts, habits</td><td>Subject + base verb (s/es for he/she/it)</td><td>She <em>reads</em> every evening.</td></tr>
+        <tr><td><strong>Present Continuous</strong></td><td>Actions happening now</td><td>am/is/are + verb-ing</td><td>He <em>is reading</em> now.</td></tr>
+        <tr><td><strong>Simple Past</strong></td><td>Completed actions in the past</td><td>Subject + verb-ed / irregular form</td><td>They <em>ran</em> to school.</td></tr>
+        <tr><td><strong>Past Continuous</strong></td><td>Ongoing past action</td><td>was/were + verb-ing</td><td>She <em>was sleeping</em> when I called.</td></tr>
+        <tr><td><strong>Simple Future</strong></td><td>Actions that will happen</td><td>will + base verb / going to</td><td>We <em>will travel</em> tomorrow.</td></tr>
+        <tr><td><strong>Present Perfect</strong></td><td>Past with present relevance</td><td>have/has + past participle</td><td>I <em>have finished</em> my homework.</td></tr>
+      </table>
+    </div>
+
+    <div class="exercise-box">
+      <h4>📝 Tense Exercises</h4>
+      <ol class="exercises">
+        <li><span class="badge-easy">Fill in</span> Fill in the correct tense of the verb in brackets:
+          <ul class="content-list" style="margin-top:8px;">
+            <li>a) Every morning, the sun _______ (rise) in the east.</li>
+            <li>b) Yesterday, she _______ (find) a mysterious letter in the post.</li>
+            <li>c) At 8 pm last night, we _______ (watch) a film.</li>
+            <li>d) I _______ (never / visit) Japan before.</li>
+            <li>e) By next week, they _______ (finish) the project.</li>
+          </ul>
+        </li>
+        <li><span class="badge-med">Rewrite</span> Rewrite this paragraph in the <strong>past tense</strong>:
+          <div class="passage-box" style="margin-top:10px;">
+            <p>"Maya walks carefully across the bridge. The river below is rushing fast. She holds her bag tightly and looks ahead. A guard watches from the gate."</p>
+          </div>
+        </li>
+        <li><span class="badge-hard">Write</span> Write three sentences for each tense (Present, Past, Future) about a <strong>trip to the mountains</strong>. Use a different verb each time.</li>
+      </ol>
+    </div>
+
+    <div class="answer-box">
+      <h4>✅ Answers — Tenses</h4>
+      <p><strong>Ex 1:</strong> a) rises b) found c) were watching d) have never visited e) will have finished</p>
+      <p><strong>Ex 2:</strong> "Maya walked carefully across the bridge. The river below was rushing fast. She held her bag tightly and looked ahead. A guard watched from the gate."</p>
+    </div>
+  </div>
+
+  <div id="c5-sentence">
+    <div class="topic-header"><h3>Sentence Structure</h3></div>
+    <div class="card">
+      <div class="columns-2">
+        <div class="concept-box">
+          <h4>Simple Sentence</h4>
+          <p>One main clause. One complete idea.</p>
+          <p><em>The dog barked.</em></p>
+          <p><em>Maya reached the summit.</em></p>
+        </div>
+        <div class="concept-box">
+          <h4>Compound Sentence</h4>
+          <p>Two main clauses joined by <strong>FANBOYS</strong> conjunctions:<br>For, And, Nor, But, Or, Yet, So</p>
+          <p><em>The dog barked, <strong>but</strong> no one heard it.</em></p>
+        </div>
+      </div>
+      <div class="concept-box" style="margin-top:12px;">
+        <h4>Complex Sentence</h4>
+        <p>One main clause + one (or more) <strong>subordinate clause</strong> (which cannot stand alone). Joined by subordinating conjunctions: <em>because, although, when, after, since, unless, while, if, until</em></p>
+        <p><em><strong>Although</strong> the storm was fierce, Maya continued climbing.</em></p>
+        <p><em>She smiled <strong>when</strong> she reached the top.</em></p>
+      </div>
+    </div>
+
+    <div class="exercise-box">
+      <h4>📝 Sentence Structure Exercises</h4>
+      <ol class="exercises">
+        <li><span class="badge-easy">Identify</span> Label each sentence as Simple (S), Compound (C) or Complex (CX):
+          <ul class="content-list" style="margin-top:8px;">
+            <li>a) The children laughed. [ ]</li>
+            <li>b) She was tired, so she went to bed early. [ ]</li>
+            <li>c) Although he was afraid, he stepped into the dark room. [ ]</li>
+            <li>d) The teacher spoke, and the class listened carefully. [ ]</li>
+            <li>e) Because it was raining, the match was cancelled. [ ]</li>
+          </ul>
+        </li>
+        <li><span class="badge-med">Join</span> Join these pairs of simple sentences to make compound or complex sentences:
+          <ul class="content-list" style="margin-top:8px;">
+            <li>a) The homework was difficult. Ravi finished it. (use: although)</li>
+            <li>b) She loves music. She plays guitar every day. (use: and)</li>
+            <li>c) The expedition began. The weather was bad. (use: even though)</li>
+          </ul>
+        </li>
+        <li><span class="badge-hard">Write</span> Write one sentence of each type about a school sports day. Then combine all three ideas into one complex sentence using two conjunctions.</li>
+      </ol>
+    </div>
+
+    <div class="answer-box">
+      <h4>✅ Answers — Sentence Structure</h4>
+      <p><strong>Ex 1:</strong> a) S b) C c) CX d) C e) CX</p>
+      <p><strong>Ex 2:</strong> a) Although the homework was difficult, Ravi finished it. b) She loves music and plays guitar every day. c) Even though the weather was bad, the expedition began.</p>
+    </div>
+  </div>
+
+  <div id="c5-punct">
+    <div class="topic-header"><h3>Punctuation Rules</h3></div>
+    <div class="card">
+      <table>
+        <tr><th>Mark</th><th>Name</th><th>When to use</th><th>Example</th></tr>
+        <tr><td><strong>.</strong></td><td>Full stop</td><td>End of a statement</td><td>She ran home.</td></tr>
+        <tr><td><strong>?</strong></td><td>Question mark</td><td>End of a question</td><td>Where did she go?</td></tr>
+        <tr><td><strong>!</strong></td><td>Exclamation mark</td><td>Strong emotion or command</td><td>Watch out!</td></tr>
+        <tr><td><strong>,</strong></td><td>Comma</td><td>Lists; after introductory clause; before conjunction in compound sentence</td><td>She bought apples, oranges, and mangoes.</td></tr>
+        <tr><td><strong>"..."</strong></td><td>Speech marks</td><td>Direct speech (what someone says)</td><td>"Come here," she said.</td></tr>
+        <tr><td><strong>'</strong></td><td>Apostrophe</td><td>Possession or contraction</td><td>Ravi's book; I can't go.</td></tr>
+        <tr><td><strong>:</strong></td><td>Colon</td><td>Before a list or explanation</td><td>She needed three things: courage, patience, and skill.</td></tr>
+        <tr><td><strong>;</strong></td><td>Semicolon</td><td>Joining closely related main clauses</td><td>The sun set; the stars appeared.</td></tr>
+      </table>
+    </div>
+
+    <div class="exercise-box">
+      <h4>📝 Punctuation Exercises</h4>
+      <ol class="exercises">
+        <li><span class="badge-easy">Add punctuation</span> Add the correct punctuation to these sentences:
+          <ul class="content-list" style="margin-top:8px;">
+            <li>a) where are you going tomorrow</li>
+            <li>b) she bought bread milk eggs and butter</li>
+            <li>c) help shouted the swimmer</li>
+            <li>d) its not fair said the boy its always the same</li>
+          </ul>
+        </li>
+        <li><span class="badge-med">Apostrophes</span> Add apostrophes where needed:
+          <ul class="content-list" style="margin-top:8px;">
+            <li>a) The dogs collar was muddy.</li>
+            <li>b) I cant believe its already Tuesday.</li>
+            <li>c) Weve finished all of the childrens homework.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+    <div class="answer-box">
+      <h4>✅ Answers — Punctuation</h4>
+      <p><strong>Ex 1:</strong> a) Where are you going tomorrow? b) She bought bread, milk, eggs, and butter. c) "Help!" shouted the swimmer. d) "It's not fair," said the boy. "It's always the same."</p>
+      <p><strong>Ex 2:</strong> a) The dog's collar was muddy. b) I can't believe it's already Tuesday. c) We've finished all of the children's homework.</p>
+    </div>
+  </div>
+
+  <div id="c5-articles">
+    <div class="topic-header"><h3>Articles & Prepositions</h3></div>
+    <div class="card">
+      <div class="columns-2">
+        <div>
+          <h4>Articles: a, an, the</h4>
+          <div class="rule-box">
+            <h4>📌 Rules</h4>
+            <ul class="content-list">
+              <li><strong>a</strong> — before consonant sounds: <em>a book, a university</em></li>
+              <li><strong>an</strong> — before vowel sounds: <em>an apple, an hour</em></li>
+              <li><strong>the</strong> — specific or unique things: <em>the sun, the book I mentioned</em></li>
+              <li>No article — general plural nouns: <em>Books are helpful.</em></li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <h4>Common Prepositions</h4>
+          <div class="rule-box">
+            <h4>📌 Categories</h4>
+            <ul class="content-list">
+              <li><strong>Place:</strong> in, on, at, under, beside, behind, above</li>
+              <li><strong>Time:</strong> at, on, in, before, after, during, since</li>
+              <li><strong>Direction:</strong> to, from, into, onto, towards</li>
+              <li><strong>Other:</strong> by, with, without, about, for, of</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="exercise-box">
+      <h4>📝 Articles & Prepositions Exercises</h4>
+      <ol class="exercises">
+        <li><span class="badge-easy">Fill in articles</span> Fill in <em>a, an</em> or <em>the</em>:
+          <ul class="content-list" style="margin-top:8px;">
+            <li>a) She ate _____ apple and _____ banana for breakfast.</li>
+            <li>b) _____ Nile is _____ longest river in _____ world.</li>
+            <li>c) He wants to be _____ engineer when he grows up.</li>
+          </ul>
+        </li>
+        <li><span class="badge-med">Fill in prepositions</span> Fill in the correct preposition:
+          <ul class="content-list" style="margin-top:8px;">
+            <li>a) The cat is sitting _____ the chair.</li>
+            <li>b) She has lived here _____ 2015.</li>
+            <li>c) The train arrives _____ 7 o'clock _____ the morning.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+    <div class="answer-box">
+      <h4>✅ Answers</h4>
+      <p><strong>Articles:</strong> a) an apple, a banana b) The Nile, the longest river, the world c) an engineer</p>
+      <p><strong>Prepositions:</strong> a) on b) since c) at 7 o'clock, in the morning</p>
+    </div>
+  </div>
+</div>
+
+<!-- ====== CLASS 5: VOCABULARY ====== -->
+<div id="c5-vocab">
+  <div class="unit-header">
+    <div class="unit-tag">CLASS 5 · SECTION D</div>
+    <h2>📚 Vocabulary Development</h2>
+  </div>
+
+  <div class="topic-header"><h3>Synonyms & Antonyms</h3></div>
+  <div class="card">
+    <div class="columns-2">
+      <div class="concept-box">
+        <h4>Synonyms</h4>
+        <p>Words with <strong>similar meanings</strong>. Using synonyms avoids repetition and makes writing more interesting.</p>
+        <table style="margin-top:8px;">
+          <tr><th>Word</th><th>Synonyms</th></tr>
+          <tr><td>happy</td><td>joyful, elated, content, cheerful</td></tr>
+          <tr><td>sad</td><td>unhappy, miserable, gloomy, sorrowful</td></tr>
+          <tr><td>big</td><td>huge, enormous, vast, massive</td></tr>
+          <tr><td>said</td><td>whispered, shouted, replied, muttered</td></tr>
+        </table>
+      </div>
+      <div class="concept-box">
+        <h4>Antonyms</h4>
+        <p>Words with <strong>opposite meanings</strong>. Understanding antonyms builds vocabulary range.</p>
+        <table style="margin-top:8px;">
+          <tr><th>Word</th><th>Antonym</th></tr>
+          <tr><td>brave</td><td>cowardly</td></tr>
+          <tr><td>ancient</td><td>modern</td></tr>
+          <tr><td>expand</td><td>contract</td></tr>
+          <tr><td>transparent</td><td>opaque</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="topic-header"><h3>Prefixes & Suffixes</h3></div>
+  <div class="card">
+    <table>
+      <tr><th>Prefix/Suffix</th><th>Meaning</th><th>Examples</th></tr>
+      <tr><td><strong>un-</strong></td><td>not / reverse</td><td>unhappy, unlock, unusual</td></tr>
+      <tr><td><strong>re-</strong></td><td>again</td><td>rewrite, return, rebuild</td></tr>
+      <tr><td><strong>mis-</strong></td><td>wrongly</td><td>misunderstand, mislead</td></tr>
+      <tr><td><strong>pre-</strong></td><td>before</td><td>preview, prehistoric, prepare</td></tr>
+      <tr><td><strong>-ful</strong></td><td>full of</td><td>hopeful, beautiful, careful</td></tr>
+      <tr><td><strong>-less</strong></td><td>without</td><td>hopeless, careless, homeless</td></tr>
+      <tr><td><strong>-tion/-sion</strong></td><td>act of/state of</td><td>education, decision, confusion</td></tr>
+      <tr><td><strong>-ous</strong></td><td>having quality of</td><td>dangerous, famous, nervous</td></tr>
+    </table>
+
+    <div class="exercise-box">
+      <h4>📝 Vocabulary Exercises</h4>
+      <ol class="exercises">
+        <li><span class="badge-easy">Synonyms</span> Replace the underlined word with a more interesting synonym:
+          <ul class="content-list" style="margin-top:8px;">
+            <li>a) The house was <u>old</u>. → _______</li>
+            <li>b) She <u>walked</u> into the room. → _______</li>
+            <li>c) The mountain was <u>big</u>. → _______</li>
+          </ul>
+        </li>
+        <li><span class="badge-med">Prefixes/Suffixes</span> Add a prefix or suffix to create new words. Then write a sentence using each:
+          <ul class="content-list" style="margin-top:8px;">
+            <li>a) ____happy → _______</li>
+            <li>b) hope____ → _______</li>
+            <li>c) ____read → _______</li>
+          </ul>
+        </li>
+        <li><span class="badge-hard">Idioms</span> Explain the meaning of these idioms and use each in a sentence:
+          <ul class="content-list" style="margin-top:8px;">
+            <li>a) "It's raining cats and dogs."</li>
+            <li>b) "Break a leg!"</li>
+            <li>c) "The ball is in your court."</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+  </div>
+</div>
+
+<hr class="divider-line">
+
+<!-- ================================================================ -->
+<!--                     CLASS 6 SECTION                              -->
+<!-- ================================================================ -->
+
+<div class="class-header page-break" id="class6">
+  <h1>📗 Class 6 English</h1>
+  <p>Cambridge Primary Stage 6 / Lower Secondary — Advanced Reading, Analytical Writing, Complex Grammar & Rich Vocabulary</p>
+</div>
+
+<!-- ====== CLASS 6: READING ====== -->
+<div id="c6-reading">
+  <div class="unit-header">
+    <div class="unit-tag">CLASS 6 · SECTION A</div>
+    <h2>📖 Reading — Advanced Fiction & Non-Fiction</h2>
+  </div>
+
+  <div class="card">
+    <h4>Reading at Stage 6: What's Different?</h4>
+    <p>At Stage 6, you are expected to read <strong>more critically</strong>. This means:</p>
+    <ul class="content-list">
+      <li>Analysing the <strong>writer's craft</strong> — word choice, structure, language techniques</li>
+      <li>Understanding <strong>themes and ideas</strong> beneath the surface</li>
+      <li>Comparing how different writers handle similar subjects</li>
+      <li>Evaluating the <strong>purpose and audience</strong> of different text types</li>
+      <li>Using <strong>precise textual evidence</strong> in your answers</li>
+    </ul>
+  </div>
+
+  <div id="c6-fiction">
+    <div class="topic-header"><h3>Fiction Passage — Classic Adventure</h3></div>
+
+    <div class="passage-box">
+      <div class="passage-title">The Night Crossing</div>
+      <p class="indent">The river had no name on any map that Nadia owned. It was wide and black and moved with a slowness that suggested enormous depth. She stood at its edge in the moonless dark, her torch battery nearly spent, the thin beam barely reaching the opposite bank.</p>
+      <p class="indent">Behind her, the sounds of the forest — so familiar these past three weeks — had become suddenly hostile. A branch cracked. Then silence. The kind of silence that is not empty at all, but full of something waiting.</p>
+      <p class="indent">She had two choices. Cross now, in the dark, with nothing but a length of rope and her own stubbornness. Or wait for dawn — by which time, whoever was following her would have closed the gap entirely.</p>
+      <p class="indent">Nadia had survived worse by not waiting. She tied the rope around the widest tree she could find, tested it twice with her full weight, and stepped into the river.</p>
+      <p class="indent">The cold was a physical thing, a fist closing around her chest. The current, deceptive from the bank, pulled at her legs with the insistence of hands. But her grip on the rope held. Step by step, inch by inch, she moved through the dark water until her feet found solid ground.</p>
+      <p class="indent">She lay on the far bank, gasping, staring up at a sky full of cold stars. She had made it. For now.</p>
+      <div class="passage-source">— Original passage for educational purposes</div>
+    </div>
+
+    <div class="exercise-box">
+      <h4>📝 Comprehension Questions — Class 6 Fiction</h4>
+      <div class="instructions">Answer in full, analytical sentences. Quote from the text to support your ideas.</div>
+      <ol class="exercises">
+        <li><span class="badge-easy">Literal</span> What two choices did Nadia face at the river? What did she decide to do, and why?</li>
+        <li><span class="badge-med">Language</span> Analyse the phrase <em>"The kind of silence that is not empty at all, but full of something waiting."</em> What does this suggest about Nadia's situation? What technique is the writer using?</li>
+        <li><span class="badge-med">Language</span> Look at paragraph 5. The writer uses two metaphors. Identify them and explain what effect each one creates.</li>
+        <li><span class="badge-hard">Structure</span> How does the writer build tension throughout the passage? Refer to at least <strong>three different</strong> techniques or language choices.</li>
+        <li><span class="badge-hard">Character</span> What impression do you get of Nadia as a character? Use evidence from <strong>across the whole passage</strong> to support your answer.</li>
+        <li><span class="badge-hard">Evaluative</span> The last line is: <em>"She had made it. For now."</em> Why do you think the writer chose to end with "For now"? What effect does it create?</li>
+      </ol>
+    </div>
+
+    <div class="answer-box">
+      <h4>✅ Sample Answers — Class 6 Fiction</h4>
+      <ol class="exercises">
+        <li>Nadia's two choices were to cross immediately in the dark, or wait for dawn. She chose to cross at once because waiting would allow whoever was following her to close the gap and catch her. The text states she "had survived worse by not waiting," suggesting this was a deliberate, calculated decision.</li>
+        <li>The phrase uses <strong>personification</strong> — describing silence as being "full of something waiting" implies a lurking, sinister presence. It creates tension by suggesting danger is near, even though it is invisible. The silence becomes something threatening rather than peaceful.</li>
+        <li>The two metaphors are: <em>"The cold was a physical thing, a fist closing around her chest"</em> (comparing cold to a fist — emphasising its power and suffocating effect) and <em>"the current...pulled at her legs with the insistence of hands"</em> (comparing the current to grasping hands — making the river feel deliberate and hostile).</li>
+        <li>The writer builds tension through: (1) <strong>Short sentences</strong> ("A branch cracked. Then silence.") which create an abrupt, breathless pace; (2) <strong>Personification</strong> of the silence and the river, making the environment feel actively threatening; (3) <strong>The narrowing of options</strong> — Nadia must cross with minimal equipment; (4) <strong>Sensory details</strong> such as "the thin beam barely reaching the opposite bank" which creates a claustrophobic atmosphere.</li>
+        <li>Nadia comes across as courageous, resourceful and experienced. We see her courage when she steps into the dark river despite the cold and current. Her resourcefulness is shown when she ties the rope and tests it with her full weight before crossing. The phrase "survived worse by not waiting" implies she is a seasoned survivor who thinks clearly under pressure.</li>
+        <li>"For now" creates a sense that Nadia's safety is only temporary. It maintains tension and suspense beyond the passage itself, suggesting that new dangers lie ahead. It prevents the ending from feeling resolved, leaving the reader unsettled and curious about what happens next.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div id="c6-nonfiction">
+    <div class="topic-header"><h3>Non-Fiction Passage — Persuasive Article</h3></div>
+
+    <div class="passage-box">
+      <div class="passage-title">Should Cars Be Banned from City Centres?</div>
+      <p class="indent">Walk through any major city at peak hour and the message is inescapable: cars have taken over. Roads that were once shared public spaces are now rivers of metal, exhaust fumes thickening the air, noise swallowing conversation. It is time to ask a serious question — are cars in city centres doing more harm than good?</p>
+      <p class="indent">The evidence against urban cars is compelling. Studies from cities including Oslo, Barcelona, and Seoul show that pedestrianising city centres reduces air pollution by up to 40%, cuts road accidents, and increases footfall in shops. People walk more. Stress levels drop. Children can play in streets again.</p>
+      <p class="indent">Of course, not everyone is convinced. Business owners fear that without cars, customers will stop coming. Elderly residents and disabled people may rely on private vehicles. These concerns are valid and must be addressed through expanded public transport, accessible shuttle services, and well-designed delivery zones.</p>
+      <p class="indent">But the question is not whether we can imagine cities without cars — Oslo has already done it. The question is whether we have the courage to change. Every year we delay, thousands more tonnes of carbon enter the atmosphere, thousands of children breathe in fumes on their walk to school, and thousands of public spaces remain surrendered to the engine rather than the human being.</p>
+      <p class="indent">The choice is not really about cars. It is about what kind of city — what kind of world — we want to live in.</p>
+      <div class="passage-source">— Adapted from a model persuasive article</div>
+    </div>
+
+    <div class="exercise-box">
+      <h4>📝 Non-Fiction Comprehension — Persuasive Text</h4>
+      <ol class="exercises">
+        <li><span class="badge-easy">Purpose</span> What is the purpose of this article? Who is the likely audience?</li>
+        <li><span class="badge-med">Language</span> How does the writer use statistics and evidence in paragraph 2? How effective is this technique?</li>
+        <li><span class="badge-med">Balance</span> The writer acknowledges counterarguments in paragraph 3. Why might a persuasive writer do this? What effect does it have?</li>
+        <li><span class="badge-hard">Language</span> Identify two persuasive language techniques in paragraph 4. Quote the relevant phrases and explain the effect of each.</li>
+        <li><span class="badge-hard">Evaluate</span> How effective is the final paragraph as a conclusion? What technique does the writer use, and why is it powerful?</li>
+      </ol>
+    </div>
+  </div>
+</div>
+
+<!-- ====== CLASS 6: WRITING ====== -->
+<div id="c6-writing">
+  <div class="unit-header">
+    <div class="unit-tag">CLASS 6 · SECTION B</div>
+    <h2>✍️ Advanced Writing Skills</h2>
+  </div>
+
+  <div id="c6-story">
+    <div class="topic-header"><h3>Narrative Writing — Advanced Techniques</h3></div>
+    <div class="card">
+      <h4>Writing Like a Published Author</h4>
+      <div class="rule-box">
+        <h4>🖊️ Advanced Narrative Techniques</h4>
+        <table>
+          <tr><th>Technique</th><th>Explanation</th><th>Example</th></tr>
+          <tr><td><strong>In medias res</strong></td><td>Begin in the middle of the action</td><td>"The building was already burning when Asha arrived."</td></tr>
+          <tr><td><strong>Flashback</strong></td><td>Return to an earlier event to give context</td><td>"She had been here before — three years ago, the night everything changed."</td></tr>
+          <tr><td><strong>Foreshadowing</strong></td><td>Hint at what will happen later</td><td>"It was the last time he would see her smile."</td></tr>
+          <tr><td><strong>Unreliable narrator</strong></td><td>A narrator who may not be telling the full truth</td><td>"I remembered exactly what happened. At least, I think I did."</td></tr>
+          <tr><td><strong>Varied pace</strong></td><td>Short sentences = fast pace; long sentences = slow, reflective pace</td><td>"She ran. She fell. She got up." vs "The afternoon dissolved slowly into a golden haze as she sat watching the river carry leaves away."</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="exercise-box">
+      <h4>📝 Advanced Story Writing Tasks</h4>
+      <ol class="exercises">
+        <li><span class="badge-med">Technique</span> Write the <strong>opening paragraph</strong> of a story using <em>in medias res</em>. Your opening line must begin with action. Then write a flashback paragraph that explains how the character got there.</li>
+        <li><span class="badge-hard">Full story</span> Write a complete story (5–6 paragraphs) titled <strong>"The Last Train"</strong>. Your story must include: a flashback, one moment of foreshadowing, and an unexpected ending. Plan your story using the five-part structure before writing.</li>
+        <li><span class="badge-hard">Analyse your own writing</span> After completing your story, write a short paragraph (3–4 sentences) identifying: two techniques you used, and why you chose them.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div id="c6-formal">
+    <div class="topic-header"><h3>Formal Letter & Report Writing</h3></div>
+    <div class="card">
+      <h4>Report Writing Structure</h4>
+      <div class="rule-box">
+        <h4>📋 Structure of a Formal Report</h4>
+        <ul class="content-list">
+          <li><strong>Title</strong> — Clear, specific heading</li>
+          <li><strong>Introduction</strong> — State the purpose of the report and what it covers</li>
+          <li><strong>Section 1 / Finding 1</strong> — Present facts, statistics, or observations with sub-heading</li>
+          <li><strong>Section 2 / Finding 2</strong> — Further evidence with sub-heading</li>
+          <li><strong>Conclusion</strong> — Summarise findings; make recommendations</li>
+        </ul>
+      </div>
+      <div class="example-box">
+        <div class="label">✅ SAMPLE REPORT INTRODUCTION</div>
+        <p><strong>Report on: Improving School Canteen Facilities</strong><br>
+        <em>Prepared by: Class 6B | Date: October 2024</em></p>
+        <p>This report examines the current state of the school canteen and presents findings from a student survey conducted in September 2024. It identifies key concerns and makes recommendations for improvement.</p>
+      </div>
+    </div>
+
+    <div class="exercise-box">
+      <h4>📝 Formal Writing Tasks</h4>
+      <ol class="exercises">
+        <li><span class="badge-med">Formal letter</span> Write a formal letter to the Mayor of your city <strong>requesting better cycling paths</strong>. Include: the problem, evidence (you can invent statistics), your proposal, and a polite request for action. Use the correct formal letter format.</li>
+        <li><span class="badge-hard">Report</span> Write a <strong>formal report</strong> on "The Impact of Screen Time on Students" for your school headteacher. Include: introduction, two sections of findings, and a conclusion with recommendations.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div id="c6-persuasive">
+    <div class="topic-header"><h3>Persuasive Writing</h3></div>
+    <div class="card">
+      <div class="rule-box">
+        <h4>🎯 DAFOREST — Persuasive Techniques</h4>
+        <table>
+          <tr><th>Letter</th><th>Technique</th><th>Example</th></tr>
+          <tr><td>D</td><td>Direct address</td><td>"You know this is the right thing to do."</td></tr>
+          <tr><td>A</td><td>Alliteration</td><td>"Schools should be safe, supportive spaces."</td></tr>
+          <tr><td>F</td><td>Facts & statistics</td><td>"90% of scientists agree that..."</td></tr>
+          <tr><td>O</td><td>Opinions presented as facts</td><td>"Clearly, this policy has failed."</td></tr>
+          <tr><td>R</td><td>Repetition</td><td>"We need change. We need it now. We need it today."</td></tr>
+          <tr><td>E</td><td>Emotive language</td><td>"Children are suffering in silence."</td></tr>
+          <tr><td>S</td><td>Rhetorical questions</td><td>"Can we really afford to wait any longer?"</td></tr>
+          <tr><td>T</td><td>Tripling (rule of three)</td><td>"It is unfair, unjust, and unacceptable."</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="exercise-box">
+      <h4>📝 Persuasive Writing Tasks</h4>
+      <ol class="exercises">
+        <li><span class="badge-med">Short task</span> Write a <strong>persuasive paragraph</strong> on "Homework should be abolished." Use at least four techniques from DAFOREST. Annotate your paragraph to identify the techniques you used.</li>
+        <li><span class="badge-hard">Full speech</span> Write a <strong>persuasive speech</strong> (4–5 paragraphs) to be delivered at a school assembly. Topic: <em>"Every student should learn a musical instrument."</em> Use a strong opening, varied techniques, acknowledgement of the opposing view, and a powerful conclusion.</li>
+      </ol>
+    </div>
+  </div>
+</div>
+
+<!-- ====== CLASS 6: GRAMMAR ====== -->
+<div id="c6-grammar">
+  <div class="unit-header">
+    <div class="unit-tag">CLASS 6 · SECTION C</div>
+    <h2>🔤 Grammar — Advanced Language Skills</h2>
+  </div>
+
+  <div id="c6-complex">
+    <div class="topic-header"><h3>Complex Sentences & Subordinate Clauses</h3></div>
+    <div class="card">
+      <div class="concept-box">
+        <h4>What is a Subordinate Clause?</h4>
+        <p>A subordinate clause <strong>depends on the main clause</strong> — it cannot stand alone as a sentence. It is introduced by a subordinating conjunction.</p>
+        <div class="example-box">
+          <div class="label">EXAMPLES</div>
+          <p><strong>Main clause:</strong> She studied hard. <strong>Subordinate clause:</strong> <em>although she was exhausted</em></p>
+          <p><strong>Combined:</strong> She studied hard, <em>although she was exhausted</em>.</p>
+          <p><em>Although she was exhausted</em>, she studied hard. (Subordinate clause first = comma required)</p>
+        </div>
+      </div>
+      <div class="rule-box">
+        <h4>📌 Subordinating Conjunctions (by meaning)</h4>
+        <table>
+          <tr><th>Meaning</th><th>Conjunctions</th></tr>
+          <tr><td>Time</td><td>when, while, after, before, since, until, as soon as</td></tr>
+          <tr><td>Reason</td><td>because, since, as, so that</td></tr>
+          <tr><td>Contrast</td><td>although, even though, whereas, while, despite</td></tr>
+          <tr><td>Condition</td><td>if, unless, provided that, as long as</td></tr>
+          <tr><td>Purpose</td><td>so that, in order that, so as to</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="exercise-box">
+      <h4>📝 Complex Sentences Exercises</h4>
+      <ol class="exercises">
+        <li><span class="badge-med">Combine</span> Join these simple sentences using the subordinating conjunction suggested:
+          <ul class="content-list" style="margin-top:8px;">
+            <li>a) She was late. She had left on time. (although)</li>
+            <li>b) He will not succeed. He practises more. (unless)</li>
+            <li>c) The children played outside. The storm broke. (until)</li>
+            <li>d) We stayed inside. We wanted to avoid the rain. (because)</li>
+          </ul>
+        </li>
+        <li><span class="badge-hard">Write</span> Write 5 complex sentences about a journey, each beginning with a different subordinating conjunction from a different category in the table above.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div id="c6-voice">
+    <div class="topic-header"><h3>Active & Passive Voice</h3></div>
+    <div class="card">
+      <div class="columns-2">
+        <div class="concept-box">
+          <h4>Active Voice</h4>
+          <p>The <strong>subject performs</strong> the action.</p>
+          <p>Structure: <strong>Subject → Verb → Object</strong></p>
+          <p><em>The dog chased the cat.</em></p>
+          <p><em>Scientists discovered a new planet.</em></p>
+          <p>✅ More direct, energetic, and clear.</p>
+        </div>
+        <div class="concept-box">
+          <h4>Passive Voice</h4>
+          <p>The <strong>subject receives</strong> the action.</p>
+          <p>Structure: <strong>Object → be + past participle → by Subject</strong></p>
+          <p><em>The cat was chased by the dog.</em></p>
+          <p><em>A new planet was discovered (by scientists).</em></p>
+          <p>✅ Used in formal writing, reports, when the agent is unknown or unimportant.</p>
+        </div>
+      </div>
+      <div class="rule-box">
+        <h4>📌 How to Form the Passive</h4>
+        <p>Take the <strong>object</strong> of the active sentence → Make it the <strong>subject</strong> → Use the correct form of <strong>to be</strong> + <strong>past participle</strong></p>
+        <table style="margin-top:8px;">
+          <tr><th>Active</th><th>Passive</th></tr>
+          <tr><td>The chef <em>cooks</em> the meal.</td><td>The meal <em>is cooked</em> by the chef.</td></tr>
+          <tr><td>She <em>wrote</em> the letter.</td><td>The letter <em>was written</em> by her.</td></tr>
+          <tr><td>They <em>are building</em> a bridge.</td><td>A bridge <em>is being built</em> by them.</td></tr>
+          <tr><td>He <em>will finish</em> the work.</td><td>The work <em>will be finished</em> by him.</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="exercise-box">
+      <h4>📝 Active & Passive Voice Exercises</h4>
+      <ol class="exercises">
+        <li><span class="badge-easy">Identify</span> Write A (active) or P (passive):
+          <ul class="content-list" style="margin-top:8px;">
+            <li>a) The match was won by our school. [ ]</li>
+            <li>b) The explorer discovered a hidden cave. [ ]</li>
+            <li>c) The letter has been sent to the parents. [ ]</li>
+            <li>d) A new law will be passed next month. [ ]</li>
+          </ul>
+        </li>
+        <li><span class="badge-med">Convert</span> Change these active sentences to passive:
+          <ul class="content-list" style="margin-top:8px;">
+            <li>a) The students cleaned the classroom.</li>
+            <li>b) The government introduced new regulations.</li>
+            <li>c) Scientists are conducting important research.</li>
+          </ul>
+        </li>
+        <li><span class="badge-hard">Choose</span> Rewrite this paragraph twice — once in active voice (for a news story), and once in passive voice (for a formal report). Explain why each choice suits its purpose.<br>
+          <em>"Workers built the new stadium in two years. The company employed 500 people. They used recycled materials throughout."</em>
+        </li>
+      </ol>
+    </div>
+
+    <div class="answer-box">
+      <h4>✅ Answers — Active & Passive</h4>
+      <p><strong>Ex 1:</strong> a) P b) A c) P d) P</p>
+      <p><strong>Ex 2:</strong> a) The classroom was cleaned by the students. b) New regulations were introduced by the government. c) Important research is being conducted by scientists.</p>
+    </div>
+  </div>
+
+  <div id="c6-speech">
+    <div class="topic-header"><h3>Direct & Indirect (Reported) Speech</h3></div>
+    <div class="card">
+      <div class="columns-2">
+        <div class="concept-box">
+          <h4>Direct Speech</h4>
+          <p>Repeats the <strong>exact words</strong> spoken, inside speech marks.</p>
+          <p><em>"I am going to the library," said Mia.</em></p>
+          <p><em>"Have you finished your work?" the teacher asked.</em></p>
+        </div>
+        <div class="concept-box">
+          <h4>Indirect (Reported) Speech</h4>
+          <p>Reports what was said <strong>without speech marks</strong>. Tense shifts back by one step. Pronouns change.</p>
+          <p><em>Mia said that she was going to the library.</em></p>
+          <p><em>The teacher asked whether he had finished his work.</em></p>
+        </div>
+      </div>
+      <div class="rule-box">
+        <h4>📌 Tense & Pronoun Changes</h4>
+        <table>
+          <tr><th>Direct Speech</th><th>Reported Speech</th></tr>
+          <tr><td>present simple → "I eat"</td><td>past simple → she ate</td></tr>
+          <tr><td>present continuous → "I am eating"</td><td>past continuous → she was eating</td></tr>
+          <tr><td>past simple → "I ate"</td><td>past perfect → she had eaten</td></tr>
+          <tr><td>will → "I will go"</td><td>would → she would go</td></tr>
+          <tr><td>"I/we" → changes to</td><td>he/she/they</td></tr>
+          <tr><td>"today/now" → changes to</td><td>that day/then</td></tr>
+          <tr><td>"here" → changes to</td><td>there</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="exercise-box">
+      <h4>📝 Direct & Indirect Speech Exercises</h4>
+      <ol class="exercises">
+        <li><span class="badge-easy">Punctuate</span> Add the correct punctuation to these direct speech sentences:
+          <ul class="content-list" style="margin-top:8px;">
+            <li>a) I can't believe we won she shouted</li>
+            <li>b) Where do you think you're going the guard demanded</li>
+            <li>c) We need to leave now he whispered urgently</li>
+          </ul>
+        </li>
+        <li><span class="badge-med">Convert</span> Change these to reported speech:
+          <ul class="content-list" style="margin-top:8px;">
+            <li>a) "I am feeling very tired today," he said.</li>
+            <li>b) "We will arrive by Tuesday," the team promised.</li>
+            <li>c) "Did you see what happened?" she asked him.</li>
+          </ul>
+        </li>
+        <li><span class="badge-hard">Back to direct</span> Convert these reported speech sentences back to direct speech:
+          <ul class="content-list" style="margin-top:8px;">
+            <li>a) She told him that she had been waiting for an hour.</li>
+            <li>b) The captain announced that they would dock the following morning.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+
+    <div class="answer-box">
+      <h4>✅ Answers — Speech</h4>
+      <p><strong>Ex 1:</strong> a) "I can't believe we won!" she shouted. b) "Where do you think you're going?" the guard demanded. c) "We need to leave now," he whispered urgently.</p>
+      <p><strong>Ex 2:</strong> a) He said that he was feeling very tired that day. b) The team promised that they would arrive by Tuesday. c) She asked him whether he had seen what happened.</p>
+      <p><strong>Ex 3:</strong> a) "I have been waiting for an hour," she told him. b) "We will dock tomorrow morning," the captain announced.</p>
+    </div>
+  </div>
+
+  <div id="c6-conditionals">
+    <div class="topic-header"><h3>Conditional Sentences (If Clauses)</h3></div>
+    <div class="card">
+      <table>
+        <tr><th>Type</th><th>When Used</th><th>Structure</th><th>Example</th></tr>
+        <tr><td><strong>Zero</strong></td><td>General truths / scientific facts</td><td>If + present simple, present simple</td><td>If you heat water to 100°C, it boils.</td></tr>
+        <tr><td><strong>First</strong></td><td>Real / possible future condition</td><td>If + present simple, will + infinitive</td><td>If it rains tomorrow, we will stay inside.</td></tr>
+        <tr><td><strong>Second</strong></td><td>Hypothetical / unlikely present/future</td><td>If + past simple, would + infinitive</td><td>If I had wings, I would fly to school.</td></tr>
+        <tr><td><strong>Third</strong></td><td>Impossible — past condition not met</td><td>If + past perfect, would have + past participle</td><td>If she had studied harder, she would have passed.</td></tr>
+      </table>
+
+      <div class="exercise-box" style="margin-top:16px;">
+        <h4>📝 Conditional Exercises</h4>
+        <ol class="exercises">
+          <li><span class="badge-easy">Complete</span> Complete with the correct form of the verb:
+            <ul class="content-list" style="margin-top:8px;">
+              <li>a) If you mix blue and yellow, you _______ (get) green.</li>
+              <li>b) If I _______ (have) more time, I would read more books.</li>
+              <li>c) If they had left earlier, they _______ (catch) the train.</li>
+              <li>d) If it doesn't rain, we _______ (have) the match outside.</li>
+            </ul>
+          </li>
+          <li><span class="badge-hard">Write</span> Write one sentence for each conditional type on the topic of: <strong>studying for exams</strong>.</li>
+        </ol>
+      </div>
+
+      <div class="answer-box">
+        <h4>✅ Answers — Conditionals</h4>
+        <p>a) get (zero) b) had (second) c) would have caught (third) d) will have (first)</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ====== CLASS 6: VOCABULARY ====== -->
+<div id="c6-vocab">
+  <div class="unit-header">
+    <div class="unit-tag">CLASS 6 · SECTION D</div>
+    <h2>📚 Vocabulary Development — Advanced</h2>
+  </div>
+
+  <div class="card">
+    <div class="topic-header" style="margin-top:0;"><h3>Word Families & Word Formation</h3></div>
+    <table>
+      <tr><th>Root Word</th><th>Noun</th><th>Verb</th><th>Adjective</th><th>Adverb</th></tr>
+      <tr><td>decide</td><td>decision</td><td>decide</td><td>decisive</td><td>decisively</td></tr>
+      <tr><td>observe</td><td>observation</td><td>observe</td><td>observant</td><td>observantly</td></tr>
+      <tr><td>courage</td><td>courage</td><td>encourage</td><td>courageous</td><td>courageously</td></tr>
+      <tr><td>persist</td><td>persistence</td><td>persist</td><td>persistent</td><td>persistently</td></tr>
+      <tr><td>create</td><td>creation/creativity</td><td>create</td><td>creative</td><td>creatively</td></tr>
+    </table>
+
+    <div class="topic-header"><h3>Advanced Idioms & Figurative Language</h3></div>
+    <table>
+      <tr><th>Expression</th><th>Meaning</th><th>Example Sentence</th></tr>
+      <tr><td>sit on the fence</td><td>avoid giving a clear opinion</td><td>The politician sat on the fence on the tax issue.</td></tr>
+      <tr><td>read between the lines</td><td>understand the hidden meaning</td><td>If you read between the lines, she's clearly unhappy.</td></tr>
+      <tr><td>a blessing in disguise</td><td>something good that seemed bad at first</td><td>Missing that train was a blessing in disguise.</td></tr>
+      <tr><td>bite the bullet</td><td>endure a painful situation</td><td>She bit the bullet and gave the difficult speech.</td></tr>
+      <tr><td>the tip of the iceberg</td><td>a small visible part of a bigger problem</td><td>This single case is just the tip of the iceberg.</td></tr>
+    </table>
+
+    <div class="exercise-box">
+      <h4>📝 Advanced Vocabulary Exercises</h4>
+      <ol class="exercises">
+        <li><span class="badge-med">Word families</span> Complete the word family table for: <em>inform, simplify, analysis, describe</em></li>
+        <li><span class="badge-med">Context clues</span> Use context to find the meaning of the underlined word, then replace it with a synonym:
+          <ul class="content-list" style="margin-top:8px;">
+            <li>a) Her <u>tenacious</u> grip on the rope saved her life during the flood.</li>
+            <li>b) The speech was so <u>eloquent</u> that even the opponents applauded.</li>
+            <li>c) His <u>ambiguous</u> answer left everyone confused about his real feelings.</li>
+          </ul>
+        </li>
+        <li><span class="badge-hard">Idioms in context</span> Write a paragraph of 6–8 sentences that naturally includes at least <strong>three idioms</strong> from the table above. The paragraph should tell a short anecdote about a challenge you overcame (real or imagined).</li>
+      </ol>
+    </div>
+  </div>
+</div>
+
+<!-- ================================================================ -->
+<!--                 STUDY SCHEDULES                                   -->
+<!-- ================================================================ -->
+
+<div class="class-header page-break" id="schedule" style="background: linear-gradient(135deg, #1b5e20, #2e7d32);">
+  <h1>📅 Study Schedules</h1>
+  <p>30-Day and 60-Day Learning Plans for Class 5 & 6</p>
+</div>
+
+<div class="card">
+  <h4>📘 30-Day Study Plan — Class 5</h4>
+  <p style="margin-bottom:16px; font-style:italic;">Approx. 45–60 minutes per day. Each day includes a mix of theory, examples, and practice.</p>
+  <table>
+    <tr><th>Week</th><th>Days</th><th>Topic</th><th>Daily Activity</th></tr>
+    <tr class="schedule-day"><td rowspan="5"><strong>Week 1</strong><br>Reading</td><td>Day 1</td><td class="schedule-topic">Comprehension Intro</td><td class="schedule-activity">Learn 3 question types (literal/inferential/evaluative). Read Passage 1. Answer Q1–3.</td></tr>
+    <tr><td>Day 2</td><td>Fiction Reading</td><td>Read passage again. Answer Q4–6. Check answers.</td></tr>
+    <tr class="schedule-day"><td>Day 3</td><td>Non-Fiction Reading</td><td>Read biography passage. Answer all questions. Discuss purpose & audience.</td></tr>
+    <tr><td>Day 4</td><td>Vocabulary in Context</td><td>Find 10 new words from passages. Write definitions & sentences.</td></tr>
+    <tr class="schedule-day"><td>Day 5</td><td>Review Day</td><td>Re-read both passages. Identify figurative language. Journal reflection.</td></tr>
+
+    <tr><td rowspan="5"><strong>Week 2</strong><br>Writing</td><td>Day 6</td><td class="schedule-topic">PEEL Paragraphs</td><td class="schedule-activity">Learn PEEL structure. Write 2 PEEL paragraphs with feedback.</td></tr>
+    <tr class="schedule-day"><td>Day 7</td><td>Story Structure</td><td>Learn 5-part story plan. Plan a story using the template.</td></tr>
+    <tr><td>Day 8</td><td>Story Writing</td><td>Write first draft of story (guided). Focus on opening and conflict.</td></tr>
+    <tr class="schedule-day"><td>Day 9</td><td>Letter Writing</td><td>Learn formal vs informal. Write one informal letter (friend).</td></tr>
+    <tr><td>Day 10</td><td>Descriptive Writing</td><td>Learn 5 techniques. Rewrite dull sentences. Write 1 descriptive paragraph.</td></tr>
+
+    <tr class="schedule-day"><td rowspan="5"><strong>Week 3</strong><br>Grammar</td><td>Day 11</td><td class="schedule-topic">Parts of Speech</td><td class="schedule-activity">Learn all 9 parts of speech. Complete identification exercises.</td></tr>
+    <tr><td>Day 12</td><td>Tenses</td><td>Learn 6 tenses with examples. Complete fill-in exercises.</td></tr>
+    <tr class="schedule-day"><td>Day 13</td><td>Sentence Structure</td><td>Simple, compound, complex sentences. Label and write examples.</td></tr>
+    <tr><td>Day 14</td><td>Punctuation</td><td>Learn all 8 marks. Complete punctuation exercises.</td></tr>
+    <tr class="schedule-day"><td>Day 15</td><td>Articles & Prepositions</td><td>Learn rules. Complete fill-in exercises. Self-check.</td></tr>
+
+    <tr><td rowspan="5"><strong>Week 4</strong><br>Vocab + Review</td><td>Day 16</td><td class="schedule-topic">Synonyms & Antonyms</td><td class="schedule-activity">Build synonym lists for 10 common words. Write sentences.</td></tr>
+    <tr class="schedule-day"><td>Day 17</td><td>Prefixes & Suffixes</td><td>Learn 8 prefix/suffix rules. Make new words. Write definitions.</td></tr>
+    <tr><td>Day 18</td><td>Idioms</td><td>Learn 10 idioms. Write meanings and practice sentences.</td></tr>
+    <tr class="schedule-day"><td>Day 19</td><td>Full Revision</td><td>Re-do 1 exercise from each week. Identify weak areas.</td></tr>
+    <tr><td>Day 20–25</td><td>Consolidation</td><td>Re-do any weak topics. Write a full timed story. Complete Unit Test 1.</td></tr>
+    <tr class="schedule-day"><td></td><td>Day 26–30</td><td>Mock Tests</td><td>Timed comprehension + writing. Mark using answer key. Final review.</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h4>📗 30-Day Study Plan — Class 6</h4>
+  <p style="margin-bottom:16px; font-style:italic;">Approx. 60–75 minutes per day. More analytical depth required at Stage 6.</p>
+  <table>
+    <tr><th>Week</th><th>Days</th><th>Topic</th><th>Daily Activity</th></tr>
+    <tr class="schedule-day"><td rowspan="5"><strong>Week 1</strong><br>Advanced Reading</td><td>Day 1–2</td><td class="schedule-topic">Fiction Analysis</td><td class="schedule-activity">Read "The Night Crossing." Answer Q1–3. Focus on language analysis.</td></tr>
+    <tr><td>Day 3</td><td>Language Techniques</td><td>Identify metaphors, personification, tension-building. Write analytical sentences.</td></tr>
+    <tr class="schedule-day"><td>Day 4–5</td><td>Non-Fiction / Persuasion</td><td>Read persuasive article. Analyse purpose, audience, and techniques.</td></tr>
+
+    <tr><td rowspan="5"><strong>Week 2</strong><br>Advanced Writing</td><td>Day 6–7</td><td class="schedule-topic">Narrative Techniques</td><td class="schedule-activity">Learn in medias res, flashback, foreshadowing. Write opening + flashback paragraph.</td></tr>
+    <tr class="schedule-day"><td>Day 8–9</td><td>Persuasive Writing</td><td>Learn DAFOREST. Write persuasive paragraph with annotation.</td></tr>
+    <tr><td>Day 10</td><td>Formal Letter/Report</td><td>Write formal letter using correct structure. Self-assess using checklist.</td></tr>
+
+    <tr class="schedule-day"><td rowspan="5"><strong>Week 3</strong><br>Advanced Grammar</td><td>Day 11–12</td><td class="schedule-topic">Complex Sentences</td><td class="schedule-activity">Learn subordinating conjunctions by type. Write 10 complex sentences.</td></tr>
+    <tr><td>Day 13</td><td>Active & Passive Voice</td><td>Learn formation rules. Convert 10 sentences each way. Analyse purpose.</td></tr>
+    <tr class="schedule-day"><td>Day 14–15</td><td>Direct/Indirect Speech</td><td>Learn tense/pronoun changes. Convert speech in both directions.</td></tr>
+
+    <tr><td rowspan="5"><strong>Week 4</strong><br>Vocab + Final Tests</td><td>Day 16</td><td class="schedule-topic">Conditionals</td><td class="schedule-activity">Learn all 4 types. Complete exercises. Write examples for each type.</td></tr>
+    <tr class="schedule-day"><td>Day 17</td><td>Word Families</td><td>Complete word family tables. Use new words in sentences.</td></tr>
+    <tr><td>Day 18</td><td>Advanced Idioms</td><td>Learn 10 idioms. Write paragraph using 3 idioms naturally.</td></tr>
+    <tr class="schedule-day"><td>Day 19–20</td><td>Full Story Writing</td><td>Write complete story using advanced techniques. Peer review.</td></tr>
+    <tr><td>Day 21–30</td><td>Mock Exams + Review</td><td>Timed papers: Reading (45 min) + Writing (45 min). Mark. Final revision of weak areas.</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h4>📅 60-Day Combined Plan (Class 5 → Class 6)</h4>
+  <table>
+    <tr><th>Days</th><th>Focus</th><th>Description</th></tr>
+    <tr class="schedule-day"><td>Days 1–15</td><td>Class 5 Core Skills</td><td>Complete all Class 5 reading, writing, and grammar sections. Daily practice exercises.</td></tr>
+    <tr><td>Days 16–20</td><td>Class 5 Vocabulary & Review</td><td>Vocabulary development. Review all grammar. Write 2 full pieces (story + letter).</td></tr>
+    <tr class="schedule-day"><td>Days 21–22</td><td>Class 5 Assessment</td><td>Complete Class 5 Unit Tests. Mark and analyse errors.</td></tr>
+    <tr><td>Days 23–38</td><td>Class 6 Core Skills</td><td>Work through all Class 6 reading, writing, and grammar sections systematically.</td></tr>
+    <tr class="schedule-day"><td>Days 39–44</td><td>Class 6 Advanced Writing</td><td>Narrative, persuasive, formal writing. Full drafts with self-assessment.</td></tr>
+    <tr><td>Days 45–48</td><td>Class 6 Assessment</td><td>Complete Class 6 Unit Tests. Detailed error analysis.</td></tr>
+    <tr class="schedule-day"><td>Days 49–54</td><td>Revision — Both Levels</td><td>Revisit weakest areas from both classes. Targeted practice exercises.</td></tr>
+    <tr><td>Days 55–60</td><td>Final Mock Exams</td><td>2 full mock exams (Reading + Writing + Grammar). Mark using rubric. Final review.</td></tr>
+  </table>
+</div>
+
+<!-- ================================================================ -->
+<!--                 ASSESSMENT TESTS                                  -->
+<!-- ================================================================ -->
+
+<div class="class-header page-break" id="tests" style="background: linear-gradient(135deg, #4a148c, #6a1b9a);">
+  <h1>📝 Assessment Tests</h1>
+  <p>Unit Tests + Final Assessment Papers for Class 5 & 6</p>
+</div>
+
+<!-- CLASS 5 UNIT TEST -->
+<div class="card">
+  <h4>📘 Class 5 — Unit Test 1: Reading & Grammar</h4>
+  <div class="test-score">
+    <div class="score-item"><div class="score-num">30</div><div class="score-lbl">Total Marks</div></div>
+    <div class="score-item"><div class="score-num">45</div><div class="score-lbl">Minutes</div></div>
+  </div>
+  <div class="passage-box">
+    <div class="passage-title">Test Passage: The Sky Library</div>
+    <p class="indent">High up in the mountains of Nepal, where the air is so thin that every breath is precious, sits the strangest library in the world. It has no walls, no electricity, and no computers. Instead, books are stored in sealed waterproof crates, delivered once a year by yak and snowshoe, to a small wooden hut that serves as the reading room for the 340 people of the village of Khumjung.</p>
+    <p class="indent">The library was started in 2009 by a retired teacher named Dorje, who had spent his life wishing he had had more books to read as a child. With the help of an international charity, he collected over 2,000 books in seven languages. Each book is numbered, catalogued, and lovingly repaired when its pages begin to fray.</p>
+    <p class="indent">What is remarkable is the demand. Despite having limited free time in a farming community, the villagers — children and adults alike — are voracious readers. Books are borrowed on a waiting list. Some titles have a queue of twelve people. "Books are not a luxury here," says Dorje with quiet pride. "They are medicine."</p>
+  </div>
+
+  <div class="exercise-box">
+    <h4>Section A: Comprehension (15 marks)</h4>
+    <ol class="exercises">
+      <li>[2 marks] Where is the library described in the passage? What is unusual about how books are delivered?</li>
+      <li>[2 marks] Who started the library and why?</li>
+      <li>[3 marks] What evidence does the writer give to show that the library is well-used by the community? Give <strong>three pieces of evidence</strong>.</li>
+      <li>[4 marks] Explain what Dorje means when he says "Books are not a luxury here. They are medicine." What does this reveal about his feelings about reading? Use evidence from the rest of the passage to support your answer.</li>
+      <li>[4 marks] How does the writer create a sense of wonder and admiration in this passage? Refer to at least <strong>two language choices</strong> in your answer.</li>
+    </ol>
+  </div>
+
+  <div class="exercise-box">
+    <h4>Section B: Grammar (15 marks)</h4>
+    <ol class="exercises">
+      <li>[3 marks] Underline the <strong>adjectives</strong> in this sentence: <em>"The small wooden hut served as a warm and welcoming space for the grateful villagers."</em></li>
+      <li>[3 marks] Rewrite these sentences in the <strong>past tense</strong>: <em>"Dorje collects books and delivers them to the village. The children read eagerly."</em></li>
+      <li>[3 marks] Join these pairs using the conjunctions in brackets:
+        <ul class="content-list" style="margin-top:8px;">
+          <li>a) The books were old. They were carefully preserved. (although)</li>
+          <li>b) He had little money. He bought more books. (yet)</li>
+        </ul>
+      </li>
+      <li>[3 marks] Add correct punctuation: <em>help the child shouted the river is rising fast we need to leave now</em></li>
+      <li>[3 marks] Fill in with a/an/the: <em>"She was _____ avid reader. _____ book she had borrowed was _____ autobiography of a famous explorer."</em></li>
+    </ol>
+  </div>
+</div>
+
+<!-- CLASS 6 UNIT TEST -->
+<div class="card">
+  <h4>📗 Class 6 — Unit Test: Writing & Language Analysis</h4>
+  <div class="test-score">
+    <div class="score-item"><div class="score-num">40</div><div class="score-lbl">Total Marks</div></div>
+    <div class="score-item"><div class="score-num">60</div><div class="score-lbl">Minutes</div></div>
+  </div>
+
+  <div class="exercise-box">
+    <h4>Section A: Language Analysis (20 marks)</h4>
+    <div class="passage-box">
+      <div class="passage-title">Extract: Neverwhere by Neil Gaiman (adapted)</div>
+      <p class="indent">Richard had been in London for three years when he stopped seeing it. He took the same tube every morning, walked past the same pigeons, bought coffee from the same plastic cup. The city had become wallpaper.</p>
+      <p class="indent">Then, one evening in November — cold and wet and very dark — he found a girl bleeding in the rain outside his flat. He could have kept walking. Most people did. Instead, he stopped.</p>
+      <p class="indent">That decision, small and unremarkable in the telling, unmade his entire life and rebuilt it into something stranger, wilder, and more terrifying than he could have imagined. London, he would discover, had another city hiding inside it. A city of monsters and markets, of angels and abattoirs, of door-girls who could walk between worlds.</p>
+    </div>
+    <ol class="exercises">
+      <li>[3 marks] <strong>Language:</strong> "The city had become wallpaper." What technique is this? What does it suggest about Richard's relationship with London? Explain fully.</li>
+      <li>[4 marks] <strong>Structure:</strong> How does the sentence length change between the first and second paragraphs? What effect does this create?</li>
+      <li>[4 marks] <strong>Language:</strong> Analyse the list in paragraph 3: "A city of monsters and markets, of angels and abattoirs, of door-girls who could walk between worlds." What effect does the writer create through this list? Include reference to sound and rhythm.</li>
+      <li>[4 marks] <strong>Character:</strong> What does the reader learn about Richard's character in this extract? Refer to specific words and phrases.</li>
+      <li>[5 marks] <strong>Whole extract:</strong> How does the writer build a sense of mystery and transformation in this passage? Consider language, structure, and narrative perspective.</li>
+    </ol>
+  </div>
+
+  <div class="exercise-box">
+    <h4>Section B: Extended Writing (20 marks)</h4>
+    <p class="instructions">Choose <strong>ONE</strong> of the following tasks. You have 30 minutes. Plan before you write.</p>
+    <ol class="exercises">
+      <li><strong>Narrative:</strong> Write a story titled <strong>"The City Below"</strong>. Your story should use at least two advanced narrative techniques (flashback, foreshadowing, in medias res, or varied pace). Write 4–5 paragraphs. [20 marks]</li>
+      <li><strong>Persuasion:</strong> Write a persuasive speech for a school debate: <strong>"This house believes that social media does more harm than good for young people."</strong> Use at least five techniques from DAFOREST. Write 4–5 paragraphs. [20 marks]</li>
+    </ol>
+    <div class="rule-box">
+      <h4>📋 Writing Mark Scheme</h4>
+      <table>
+        <tr><th>Marks</th><th>Criteria</th></tr>
+        <tr><td>17–20</td><td>Sophisticated, controlled writing. Excellent vocabulary. Varied sentence structures. Techniques used purposefully. Clear structure. Minor errors only.</td></tr>
+        <tr><td>13–16</td><td>Competent writing with some sophistication. Good vocabulary. Mostly varied structures. Techniques attempted. Clear organisation. Some errors.</td></tr>
+        <tr><td>9–12</td><td>Adequate writing with some errors. Reasonable vocabulary. Basic techniques present. Generally organised. Noticeable errors.</td></tr>
+        <tr><td>5–8</td><td>Simple writing. Limited vocabulary. Few techniques. Some organisation. Frequent errors affecting clarity.</td></tr>
+        <tr><td>1–4</td><td>Underdeveloped writing with significant errors. Unclear structure.</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- FINAL EXAM -->
+<div class="card">
+  <h4>🎯 Final Assessment — Class 5 & 6 Combined (End of Year)</h4>
+  <div class="test-score">
+    <div class="score-item"><div class="score-num">80</div><div class="score-lbl">Total Marks</div></div>
+    <div class="score-item"><div class="score-num">2 hrs</div><div class="score-lbl">Duration</div></div>
+    <div class="score-item"><div class="score-num">3</div><div class="score-lbl">Sections</div></div>
+  </div>
+  <table>
+    <tr><th>Section</th><th>Content</th><th>Marks</th><th>Time</th></tr>
+    <tr><td><strong>A</strong></td><td>Reading Comprehension (1 fiction + 1 non-fiction passage, 5 questions each)</td><td>30</td><td>45 min</td></tr>
+    <tr><td><strong>B</strong></td><td>Grammar & Language (Parts of speech, tenses, voice, speech, conditionals)</td><td>20</td><td>30 min</td></tr>
+    <tr><td><strong>C</strong></td><td>Extended Writing (1 piece: narrative OR persuasive, choice of 2 prompts)</td><td>30</td><td>45 min</td></tr>
+  </table>
+  <div class="tip-box" style="margin-top:16px;">
+    <div class="tip-label">📌 EXAM TIPS</div>
+    <ul class="content-list">
+      <li>Read the passage <strong>twice</strong> before answering.</li>
+      <li>For comprehension: always quote or refer to the text — never answer from memory.</li>
+      <li>For writing: spend 5 minutes planning before you start writing.</li>
+      <li>Check your work for punctuation and tense consistency.</li>
+      <li>Aim for varied sentence structures — not every sentence should start the same way.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- SPEAKING & LISTENING -->
+<div class="unit-header" style="background: linear-gradient(135deg, #004d40, #00695c);">
+  <div class="unit-tag">BOTH CLASSES · SECTION E (OPTIONAL)</div>
+  <h2>🎤 Speaking & Listening Activities</h2>
+</div>
+
+<div class="card">
+  <div class="columns-2">
+    <div>
+      <h4>Class 5 Activities</h4>
+      <div class="concept-box">
+        <ul class="content-list">
+          <li><strong>Read Aloud:</strong> Read a favourite poem or story opening to the class with expression.</li>
+          <li><strong>Role Play:</strong> Act out a scene from one of the reading passages. Assign roles.</li>
+          <li><strong>Discussion:</strong> "Should young people be allowed to climb mountains?" — argue for/against.</li>
+          <li><strong>News Broadcast:</strong> Write and present a 2-minute school news broadcast.</li>
+          <li><strong>Poem Recitation:</strong> Memorise and perform a short poem with expression and gesture.</li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <h4>Class 6 Activities</h4>
+      <div class="concept-box">
+        <ul class="content-list">
+          <li><strong>Debate:</strong> "Homework should be banned." Two teams of 3, formal debate structure.</li>
+          <li><strong>Persuasive Speech:</strong> Deliver 3-minute speech to class on a chosen topic. Q&A afterwards.</li>
+          <li><strong>Book Discussion:</strong> Discuss a shared reading text — characters, themes, personal response.</li>
+          <li><strong>Interview:</strong> Hot-seat a character from a story read in class. Ask analytical questions.</li>
+          <li><strong>Presentation:</strong> 5-minute presentation on a current affairs topic with visual support.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="card" style="background:#1a237e; color:white; text-align:center; margin-top:40px;">
+  <h4 style="color:#ffd54f; font-size:16pt;">Cambridge Primary English — Stage 5 & 6</h4>
+  <p style="opacity:0.8;">Complete Learning Material · Reading · Writing · Grammar · Vocabulary · Speaking & Listening</p>
+  <p style="opacity:0.6; font-size:10pt; margin-top:10px;">This material is aligned with Cambridge Primary English Curriculum Framework.<br>
+  Content is for educational purposes. Designed for self-study, classroom use, and home tutoring.</p>
+</div>
+
+</div><!-- end container -->
+</body>
+</html>
